@@ -1,0 +1,1 @@
+The NIST Low-Cost Air Quality Monitor is a scalable, modular system designed to measure a variety of atmospheric parameters and gases. While NIST is no longer supporting this work, instructions for manufacturing and operating these boxes are made public so others may continue using this knowledge.
