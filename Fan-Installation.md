@@ -25,7 +25,12 @@ This is the first step towards assembling the station. Note - all required tools
 
 | Step | Photo | Description |
 | ---- | ----- | ----------- |
+| 1 | ![IMG_8069](https://github.com/user-attachments/assets/64b57252-3e52-48f7-87eb-141b5e8026e2) | Exterior of enclosure with fan shroud and screens removed |
 | 3 | ![IMG_8072](https://github.com/user-attachments/assets/5a1d1c8c-89c5-4efc-8b02-4cb9cf93c176) | Fan assembly components: L->R = flexible fan screen, hard fan guard, fan, and fan filter |
+| 3 | <img width="387" height="643" alt="fan_arrows" src="https://github.com/user-attachments/assets/02eadd52-2264-47a5-a19a-fc0cb16f053d" /> | Fan with direction arrows. Arrows represent fan direction and rotation |
+| 4/5 | <img width="506" height="786" alt="Screenshot 2025-09-08 at 2 48 33 PM" src="https://github.com/user-attachments/assets/a4325923-988c-4ebd-a4d6-746c84ef98f8" /> | Fan shroud re-attached with gap indicating screws need to be tightened further. |
+
+
 
 
 
