@@ -21,5 +21,12 @@ This is the first step towards assembling the station. Note - all required tools
 | 5 | Repeat steps for top fan assembly. Fan direction should be set for exhaust. |
 | 6 | Attach fan cable extenders (from the fan kit) to both fan wires. These are needed so the door can easily be opened/closed without disconnecting the fan | 
 
+## Section Photos
+
+| Step | Photo | Description |
+| ---- | ----- | ----------- |
+| 3 | ![IMG_8072](https://github.com/user-attachments/assets/5a1d1c8c-89c5-4efc-8b02-4cb9cf93c176) | Fan assembly components: L->R = flexible fan screen, hard fan guard, fan, and fan filter |
+
+
 
 
