@@ -21,12 +21,14 @@ In this section we will be assembling the station's bottom access panel and inst
 | Valve Manifold | 2 | [valve_manifold_drawing.pdf](https://github.com/user-attachments/files/22241814/valve_manifold_drawing.pdf) | We machined these custom from 6061 aluminum stock. These may also be manufactured by a service bureau. |
 | Annondized Aluminum Station Panel | 1 | | | These were manufactured by FrontPanelExpress |
 | Elastomer Gasket | 1 | | These were ordered from Xometry.com, manufactured using 0.0625in Neoprene Smooth Black, Hardness: 30A |
+| G4 Station Box Cutout | 1 | | This is used to draw the cut-out lines on the enclosure for the station access panel. |
+| G4 Station Box Hole Guide | 1 | | This is used after the hole is cut in the box to draw/drill mounting holes for the access panel | 
 
 ### Cutting out station box 
 
 * include instructions here about cutting out the box. Maybe the stencils*
 
-### Assembling the station panel
+### Station Access Panel Assembly
 
 | Step | Description |
 | ---- | ----------- |
@@ -43,6 +45,8 @@ In this section we will be assembling the station's bottom access panel and inst
 | 11 | Place gasket on underside of the panel. Line up with holes.<br><br>Take 2 SS 4-40 ½” screws, place them in upper 2 corners. These are used to help hold the panel and gasket in place. Install the panel.<br><br>Install washer, then lock nut on 2 screws. Using a **phillips head screwdriver and ¼” wrench**, tighten screws to hold panel in place. *DO NOT TIGHTEN SCREWS FULLY YET.*
 | 12 | Repeat process for remaining screws. You will need to move the gasket around slightly to get screws through the holes (which is why you don’t want the panel too tight at this point). *AT THIS POINT ONLY HAND TIGHTEN THEM.*<br><br>Once all are installed, repeat process from step 11. Fully tighten all screws at this point. Gasket will slightly compress when tight enough.<br><br> *NOTE: SCREWS MAY STRIP WHILE INSTALLING THEM. USE A GOOD SCREWDRIVER* <br><br>*ADDITIONALLY - IT IS VERY EASY TO STRIP THE LOCK NUTS. IF IT DOESN’T FEEL RIGHT, STOP, OTHERWISE YOU WILL NEED TO CUT THEM WITH A HACKSAW*
 
+### Station Access Panel Assembly Photos
+
 | Step | Photo | Description |
 | ---- | ----- | ----------- |
 | 1 | <img width="502" height="367" alt="bottom_panel_notch" src="https://github.com/user-attachments/assets/9134b15d-0f7e-4e91-b428-678521d625ac" /> | Red arrow indicates proper alignment with notches. |
@@ -53,6 +57,39 @@ In this section we will be assembling the station's bottom access panel and inst
 | 11 | ![IMG_8181](https://github.com/user-attachments/assets/4c1dab1d-57a1-4daf-8096-f61cb1057271) | Elastomer gasket seal lined up with the panel. Both panel and gasket are mounted to the exterior of the box. |
 | 12 | ![IMG_8184](https://github.com/user-attachments/assets/aded7e0e-12a4-4e77-9b11-0efef29b3a8c) | Interior view, panel fully attached to the station box | 
 | 12 | ![IMG_8185](https://github.com/user-attachments/assets/464f485e-c660-48e5-9c04-6ce50b69c5f7) | Exterior view, panel fully attached to the station box |
+
+### Electronics Panel Assembly
+
+| Part | Quantity | 
+| ---- | -------- |
+| Board snap in connectors | 12 |
+| #6 1/2" wood screws | 12 |
+| $4-40 1/2" SS screws | 4 |
+| #4-40 SS lock nut | 4 |
+| #4 SS Washer | 4 |
+| $6-32 3/4" standoff | 2 |
+| #6-32 1/2" SS screws | 2 |
+| #6-32 3/4" SS screws | 2 |
+| #6 SS sealing washer | 2 |
+| M2.5 9mm screw | 4 |
+| M2.5 16mm standoff | 4 |
+| M2.5 SS nut | 4 |
+
+#### Prepare Station Electronics Panel 
+Next, we will prepare the acrylic (or PVC depending on the box) plate for installing station electronic components
+| Step | Description | Step Overview |
+| ---- | ----------- | ------------- |
+| 1 | Using a **table vise**, mount station panel vertically | Installing board snap in connectors |
+| 2 | Using a **pair of channel locks and a phillips head screwdriver**, install board snap ins. Leave slightly loose to move around to better fit boards/components. Leave bottom 2 holes (identified on panel) empty. | |
+| 3 | Install 4-40 screw on lower power supply panel hole. Face phillips head out, nut and washer on rear side of the panel.<br><br>Using a **phillips head screwdriver and a ¼” wrench**, screw nut onto screw. **DO NOT TIGHTEN ALL THE WAY**<br><br>Grab the power supply, slide notch hole onto screw and line up with upper hole. Repeat process above installing upper screw | |
+| 4 | Pop all boards and components in to verify holes/spacers line up. If there are issues, I recommend drilling the holes out to a wider diameter. | |
+| 5 | Remove all components. Use a *pair of pliers* to compress the tabs. Be careful not to snap board edges, etc. when removing components. | |
+| 6 | Install 6-32 ¾” standoffs onto EV-3-12 solenoid valve. Use a **¼” wrench** to tighten remainder of the way.<br><br>Order does matter. “OUT” should face towards the top of the box.<br><br>Using 6-32 ½” SS screws and a **phillips head screwdriver**, attach valve to aluminum board plate.<br><br>Using the **¼” wrench**, install Clippard 1/16” hose barbs with rubber gaskets to the valve (out/in/top ports). Be careful not to over tighten. | Mount 3-way valve |
+| 7 | Install USB and HDMI cables. They are long, coil the extra beneath where the electronics panel will go. Use zip ties to tighten the coil. Tape cable ends to wall of box so accessible when further assembling station.<br><br> If your station uses ethernet, add and coil the ethernet cable here too | Prep cables |
+| 8 | Place panel inside of station. Use 10-32 ½” screws and a **phillips head screwdriver** to secure the panel in place | Mount panel in place |
+| 9 | Remove swagelok ferrule/nut set and nut from the needle valve. Install needle valve into aluminum L bracket, and tighten using a **9/16” wrench**. NEEDLE VALVES ARE DIRECTIONAL, MAKE SURE ARROW POINTS TO THE FRONT ON THE BOX WHEN INSTALLING.<br><br>Install #6 sealing washers on the 6-32 ¾” screws.<br><br>Using a **5/16” wrench and a phillips head screwdriver**, install the first screw, mounting the L-bracket assembly to the box. Do not tighten all the way.<br><br>Repeat process for other screw.<br><br>Once both are installed, fully tighten each. Sealing washer will compress, indicating a water tight seal has been formed | Assemble and install needle valve assembly |
+
+
 
 
 
