@@ -3,6 +3,7 @@
 In this section we will be assembling the station's bottom access panel and installing it onto the box.
 
 | Part | Quantity |
+| ---- | -------- |
 | Bulgin USB Connector | 1 |
 | Bulgin HDMI Connector | 1 |
 | .2” - .39” cord grip | 2 |
@@ -15,11 +16,11 @@ In this section we will be assembling the station's bottom access panel and inst
 
 **Custom Components**
 
-* need to add the files in here too
-| Component | Quantity |
-| Valve Manifold | 2 |
-| Annondized Aluminum Station Panel | 1 |
-| Elastomer Gasket | 1 |
+| Component | Quantity | File | Manufacturers note |
+| --------- | -------- | ---- | ------------------ |
+| Valve Manifold | 2 | [valve_manifold_drawing.pdf](https://github.com/user-attachments/files/22241814/valve_manifold_drawing.pdf) | We machined these custom from 6061 aluminum stock. These may also be manufactured by a service bureau. |
+| Annondized Aluminum Station Panel | 1 | | | These were manufactured by FrontPanelExpress |
+| Elastomer Gasket | 1 | | These were ordered from Xometry.com, manufactured using 0.0625in Neoprene Smooth Black, Hardness: 30A |
 
 ### Cutting out station box 
 
