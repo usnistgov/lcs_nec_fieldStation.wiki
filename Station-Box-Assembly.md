@@ -43,8 +43,9 @@ In this section we will be assembling the station's bottom access panel and inst
 | 12 | Repeat process for remaining screws. You will need to move the gasket around slightly to get screws through the holes (which is why you don’t want the panel too tight at this point). *AT THIS POINT ONLY HAND TIGHTEN THEM.*<br><br>Once all are installed, repeat process from step 11. Fully tighten all screws at this point. Gasket will slightly compress when tight enough.<br><br> *NOTE: SCREWS MAY STRIP WHILE INSTALLING THEM. USE A GOOD SCREWDRIVER* <br><br>*ADDITIONALLY - IT IS VERY EASY TO STRIP THE LOCK NUTS. IF IT DOESN’T FEEL RIGHT, STOP, OTHERWISE YOU WILL NEED TO CUT THEM WITH A HACKSAW*
 
 | Step | Photo | Description |
+| ---- | ----- | ----------- |
 | 1 | <img width="502" height="367" alt="bottom_panel_notch" src="https://github.com/user-attachments/assets/9134b15d-0f7e-4e91-b428-678521d625ac" /> | Red arrow indicates proper alignment with notches. |
-| 1 | ![IMG_8083](https://github.com/user-attachments/assets/bec02c37-6571-41f5-87c9-fcf990f246e8) | Tightning the Bulgin connector using *channel locks* |
+| 1 | ![IMG_8083](https://github.com/user-attachments/assets/bec02c37-6571-41f5-87c9-fcf990f246e8) | Tightning the Bulgin connector using *channel locks*. |
 | 6 | <img width="354" height="316" alt="panel_without_swagelok" src="https://github.com/user-attachments/assets/0dde9700-f8e9-460f-a30a-299ee9d65b0b" /> | Panel with all Bulgin connectors and cable glands installed |
 | 9 | <img width="236" height="223" alt="valve_manifold_assembly" src="https://github.com/user-attachments/assets/14c98871-1940-4e3d-ab1b-c3dc2fe4606d" /> | Fully-assembled valve manifold |
 | 10 | <img width="415" height="460" alt="fully_assembled_panel_side" src="https://github.com/user-attachments/assets/c097ff67-6517-447f-8d4d-1f4714260ab4" /> | Fully-assembled panel, side view |
