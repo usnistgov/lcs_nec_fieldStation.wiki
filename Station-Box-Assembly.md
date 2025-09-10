@@ -58,7 +58,7 @@ In this section we will be assembling the station's bottom access panel and inst
 | 12 | ![IMG_8184](https://github.com/user-attachments/assets/aded7e0e-12a4-4e77-9b11-0efef29b3a8c) | Interior view, panel fully attached to the station box | 
 | 12 | ![IMG_8185](https://github.com/user-attachments/assets/464f485e-c660-48e5-9c04-6ce50b69c5f7) | Exterior view, panel fully attached to the station box |
 
-### Electronics Panel Assembly
+## Electronics Panel Assembly
 
 | Part | Quantity | 
 | ---- | -------- |
@@ -88,6 +88,28 @@ Next, we will prepare the acrylic (or PVC depending on the box) plate for instal
 | 7 | Install USB and HDMI cables. They are long, coil the extra beneath where the electronics panel will go. Use zip ties to tighten the coil. Tape cable ends to wall of box so accessible when further assembling station.<br><br> If your station uses ethernet, add and coil the ethernet cable here too | Prep cables |
 | 8 | Place panel inside of station. Use 10-32 ½” screws and a **phillips head screwdriver** to secure the panel in place | Mount panel in place |
 | 9 | Remove swagelok ferrule/nut set and nut from the needle valve. Install needle valve into aluminum L bracket, and tighten using a **9/16” wrench**. NEEDLE VALVES ARE DIRECTIONAL, MAKE SURE ARROW POINTS TO THE FRONT ON THE BOX WHEN INSTALLING.<br><br>Install #6 sealing washers on the 6-32 ¾” screws.<br><br>Using a **5/16” wrench and a phillips head screwdriver**, install the first screw, mounting the L-bracket assembly to the box. Do not tighten all the way.<br><br>Repeat process for other screw.<br><br>Once both are installed, fully tighten each. Sealing washer will compress, indicating a water tight seal has been formed | Assemble and install needle valve assembly |
+
+#### Install Electronics Components 
+
+| Step | Description | Step Overview |
+| ---- | ----------- | ------------- |
+| 1 | Line fan up with opening on motherboard. Silver fan sticker should be pointing down. Place silver fan guard on top of the motherboard.<br><br>Grab 2 4-40 ½” screws and 2 4-40 lock nuts. Using a **phillips head screw driver** and a **¼” wrench**, install fan assembly.<br><br>Fan wires attach to screw terminal on left-hand side. Line wires up and cut extra slack. Strip wires using a **wire stripper**.<br><br>Using a **fine flathead screwdriver**, install the wires into the 0x2F screw terminal.<br><br><br><br>Yellow -> tach<br>Blue -> pwm<br>Red -> +12V<br>Black -> GND<br> | Install RPi Cooling Fan |
+| 2 | Locate RPI slot on motherboard. Using M2.5 9mm screws with a **phillips head screwdriver and a pair of pliers,** install RPi board holders into placed. Screws should be accessible from the top.<br><br>Install RPi into place.<br><br>Place 4 M2.5 nuts on threaded side of standoff. Use a **pair of pliers** to secure RPi to motherboard. | Install RPi Mounts |
+| 3 | Coil excess fan wires and secure them to RPi standoff using a zip tie. | Tidy fan wires |
+| 4 | Connect HDMI and USB (and ethernet if equipped) to the RPi.<br><br>Install motherboard into place. | Connect Panel Peripherals |
+| 5 | Connect fans to 0x2E screw terminals.<br><br>Fan 1 - upper fan (exhaust)<br>Fan 2 - lower fan (intake)<br><br>Don’t worry about tidying the cables yet, that will happen at a later step. | Connect fans to motherboard |
+| 6 | *IF 2-ENDED BARREL JACK CABLE IS ORDER, CUT IN HALF. IF RECEIVED A KIT, SKIP THE CRIMPING STEP* <br><br>Take barrel jack pigtail and strip the 2 ends of the wire. Using a crimper, crimp a 22-18 awg (red) spade connector to each end.<br><br>Plug barrel jack connector into motherboard.<br><br>Install wire with white line to +V screw terminal on power supply.<br><br>Install fully black wire to -V screw terminal on power supply. | Install 12V barrel jack connector |
+| 7 | Install sensor daughterboard into place.<br><br> Install ribbon cable. Note there is a red line for position, be sure to orient like in the photo.**If uncertain check pin connections with a multimeter first before plugging into the station | Connect mother and sensor daugtherboard |
+| 8 | Run wires from switcher valve (V3) and cut excess using **wire clippers**. Strip wires using a **wire stripper**. Wires attach to the upper right hand corner.<br><br>Install 1 wire to the +12V screw terminal (Valve Power) using a **fine screwdriver**. I recommend using the bottom one (to line up with orientation for the signal line on the second screw terminal). POLARITY OF THE WIRES DOES NOT MATTER.<br><br>Repeat this process installing the wire into the V3 screw terminal slot (Valve Signal).<br><br>Don’t worry about tidying wires, this will be done once the plumbing is installed.<br><br> | Connect V3 to sensor daughterboard |
+| 9 | Identify valve connected to 400ppm port. Repeat steps from 7, but connect to V1 terminal.<br><br>Identify valve connected to 600ppm port. Repeat steps from 7, but connect to V2 terminal.<br><br>Don’t worry about tidying wires, this will be done once the plumbing is installed | Connect V1 and V2 to sensor daughterboard |
+| 10 | Install 120V cable through cable POWER cable gland connector.<br><br>Using a **wire crimper**, crimp 16-14AWG (BLUE) spade connectors to the power wire. You may need to trim excess copper wires using a pair of **wire clippers**.<br><br>Using a **phillips head screwdriver**, install spade connectors to power supply.<br><br> Green -> GND symbol<br>Black -> L<br>White -> N<br><br>Push power cord slightly through cable gland. Tighten to hold cord in place (not too much, just enough so cord can’t be pulled out) | Install 120V power |
+| 11 | Install all sensors/breakout boards (except for the K96s which will be installed during the plumbing assembly section. | Populate mother and daughterboard |
+
+
+
+
+
+
 
 
 
