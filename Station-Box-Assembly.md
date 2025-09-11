@@ -36,7 +36,7 @@ This is the first step towards assembling the station. Note - all required tools
 
 ## Station Bottom Panel Assembly
 
-In this section we will be assembling the station's bottom access panel and installing it onto the box.
+During this step we will prepare, configure, and install the station box's bottom access panel.
 
 | Part | Quantity |
 | ---- | -------- |
@@ -90,6 +90,8 @@ In this section we will be assembling the station's bottom access panel and inst
 
 ## Electronics Panel Assembly
 
+During this step, we will install supporting electronics onto the station box acrylic plates and connect supporting hardware.
+
 | Part | Quantity | 
 | ---- | -------- |
 | Board snap in connectors | 12 |
@@ -134,6 +136,46 @@ Next, we will prepare the acrylic (or PVC depending on the box) plate for instal
 | 9 | Identify valve connected to 400ppm port. Repeat steps from 7, but connect to V1 terminal.<br><br>Identify valve connected to 600ppm port. Repeat steps from 7, but connect to V2 terminal.<br><br>Don’t worry about tidying wires, this will be done once the plumbing is installed | Connect V1 and V2 to sensor daughterboard |
 | 10 | Install 120V cable through cable POWER cable gland connector.<br><br>Using a **wire crimper**, crimp 16-14AWG (BLUE) spade connectors to the power wire. You may need to trim excess copper wires using a pair of **wire clippers**.<br><br>Using a **phillips head screwdriver**, install spade connectors to power supply.<br><br> Green -> GND symbol<br>Black -> L<br>White -> N<br><br>Push power cord slightly through cable gland. Tighten to hold cord in place (not too much, just enough so cord can’t be pulled out) | Install 120V power |
 | 11 | Install all sensors/breakout boards (except for the K96s which will be installed during the plumbing assembly section. | Populate mother and daughterboard |
+
+
+***
+
+## Plumbing Assembly
+
+During this step we will install the necessary tubing/Swagelok components for the real-time calibration system to operate. Additionally, this when the K96s will be installed.
+
+| Step | Description | Step Overview |
+| ---- | ----------- | ------------- |
+| 1 | Locate ⅛” Swagelok Tee. Remove Swagelok Nut and Ferrule sets.<br><br> Assemble port connector using Nuts/Ferrules from Tee. Use a **table vice and a 7/16” wrench**.<br><br>Once assembled, install port connector to Tee (view photo). | Prepare Swagelok Port Connectors |
+| 2 | Cut 2 lengths of red tubing, approx. 8” long.<br><br> Install swagelok Nuts and Ferrules to one side of each line.<br><br>Connect lines to Tee using **a 7/16” wrench**.<br><br>Connect lines to 400 and 600 ppm valves. Order does not matter. | Assemble 400/600ppm Valve Manifold Lines |
+| 3 | Cut 1 length of red tubing, approx. 6” length.<br><br>Install swagelok Nuts and Ferrules to one side of the line using a **table vice and a 7/16” wrench**.<br><br>Attach other side of line to the “OUT” port on the valve. | Assemble Feeder Line to Switcher Valve |
+| 4 | Pull K96s from their bags.<br><br>Pull 2 sets of hose barbs and rubber gaskets. Install them onto caps of 2 sensors (end user is responsible for sensor selection based on sensors that have been profiled, perform the best, etc.). Use a **¼” wrench** to tighten hose barbs on 2 of the 3 sensors. Tighten but do not overtighten, gaskets have a tendency to degrade over time if too tight.<br><br>Attach lines to valve. Note that the top port should connect to K96-1, side port to K96-2.<br><br>Connect lines to the sensors, carefully seat all sensors into the board. | Attach lines to K96-1 and K96-2 |
+
+
+***
+
+## Final Assembly
+
+During this stage we will organize wires and gas lines from the system, as well as install the stn. box mounting plates so the box may be easily mounted.
+
+**Supplies**
+| Part | Quantity |
+| ---- | -------- |
+| Zip Ties | >10 |
+|10-32 1/2" SS Screws | 4 |
+
+| Step | Description | Step Overview |
+| ---- | ----------- | ------------- |
+| 1 | Zip tie lines from valve manifold together. Run the wires from the 400/600ppm valves together with them as well.br><br>BE CAREFUL NOT TO OVERTIGHTEN THESE LINES, THEY WILL CONSTRICT AND REDUCE FLOW. | Tidy gas lines - valve manifold |
+| 2 | Zip tie lines from switcher valve together | Tidy gas lines - switcher valve -> sensor |
+| 3 | Zip tie remaining wires to the plumbing assemvly | Tidy valve wires - 400ppm/600ppm valves |
+| 4 | Coil excess wire from valve, zip tie to other wires. If the wire is very long, recommend trimming wire further and reseating into the screw terminal.<br><br>Bundle the remainder of wires together with zip ties. The goal is to make it tidy. | Tidy valve wires, switcher valve| 
+| 5 | Cut mating extender wires off fan connector assembly (where it plugs into the board, the piece that’s disconnected). If uncertain skip this step.<br><br>Coil the spare fan wires together, zip tie them. | Tidy fan wires |
+| 6 | Close the box.<br><br> Using 10-32 ½” screws, install the SS mounting panels to the back of the station. | Install stn. box mounting plate |
+
+
+
+
 
 
 
