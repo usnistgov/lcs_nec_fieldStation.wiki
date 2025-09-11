@@ -6,6 +6,18 @@ Below is a list of both custom and COTS (commercial off-the-shelf) supplies need
 * Here is where a link to the master excel inventory spreadsheet will be for users to purchase supplies*
 The components spreadsheet is broken down based where the component lives in the system, and how it might be used. If building your own system, please consider the use case (i.e. desired accuracy, need for real-time calibrations, etc.) before ordering components.
 
+## Electronics Components
+Below are the electronic KiCad files used to manufacture electronics for the boards. These boards contain surface mount electronics and can be manufactured by a board house with pick-and-place capabiltiies (such as FlashPCB.
+
+| Board | BOM | Description |
+| ----- | --- | ----------- |
+| [RPi Motherboard](https://github.com/user-attachments/files/22280770/4_1_rpi_motherboard.zip) | [RPi Motherboard BOM](https://github.com/user-attachments/files/22280738/rpi_motherboard_bom.xlsx) | Motherboard containing the Raspberry Pi, power regulation, and support systems (fan control, etc.) standardly used with the system. This board is designed to be standard. |
+| [Sensing Daugtherboard](https://github.com/user-attachments/files/22280790/4_1_sensing_daughter_board.zip) | [Sensing Daugtherboard BOM](https://github.com/user-attachments/files/22280793/sensing_daugtherboard_bom.xlsx) | Daugtherboard that holds all sensors, calibration support circuitry, etc. This is designed to be replaced as sensors/systems evolve. 
+
+
+
+
+
 ## Manufacturing Jigs
 
 A variety of custom 3D-printed jigs are used to streamline the system manufacturing process. These may be printed on any consumer-grade printer using standard print settings/filaments.
