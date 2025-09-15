@@ -50,9 +50,19 @@ During this step we will prepare, configure, and install the station box's botto
 | 4-40 SS Lock Nuts | 12 |
 | #4 SS Washers | 12 |
 
-### Cutting out station box 
+### Station Panel Cutout
+**These boxes are either made from polycarbonate or reinforced fiberglass. Respiratory care should be taken when cutting panel holes in boxes**
 
-* include instructions here about cutting out the box. Maybe the stencils*
+| Step | Description | Photos |
+| ---- | ----------- | ------ |
+| 1 | 3D print [stn. box cutout jigs](https://github.com/user-attachments/files/22276574/stn_box_cutout_jigs.zip). | |
+| 2 | Clamp station box to work surface. The bottom of the box should face up |![IMG_8280](https://github.com/user-attachments/assets/42dcdd63-d149-49d3-a115-9a5db62304ac) |
+| 3 | Measure 1 5/8" from the bottom of the box (flat side) at the center of the enclosure. Mark location. <br><br> Measure 1 11/16th from the left hand side of the box from the approximate center. Mark location. |  |
+| 4 | Line rectangular jig up with marks. 1 11/16" side should line up with the outside of the jig, 1 5/8" with the inside. Trace outline of the jig. | ![IMG_8281](https://github.com/user-attachments/assets/64e81b22-92ca-490a-96ce-0d0ceed66d1f) |
+| 5 | Using a **spring punch**, press holes in at the 4 corners of the cut-out rectangle. These are used to help center the drill bit. <br><br> Using a **drill and 5/16" drill bit**, drill out the 4 corners of the outline. These will be used at turn-around points for the **jig saw**. | ![IMG_8283](https://github.com/user-attachments/assets/5b531145-14be-4adc-a633-3a3f571fe656) |
+| 6 | Using a **jig saw**, cut along the outline. | |
+| 7 | Once removed, try fitting the hole punch outline into the panel cutout. Use the **jig saw** to expand panel if needed. <br><br> Keeping the stencil in place, drill out mounting holes using a **drill and 1/8" drill bit." |  ![IMG_8285](https://github.com/user-attachments/assets/aa993398-d4c3-42a9-a0e9-f9ef9c3f5514) ![IMG_8286](https://github.com/user-attachments/assets/2c34ef38-fc02-4856-a2f2-e09b914f29e7) |
+
 
 ### Station Access Panel Assembly
 
