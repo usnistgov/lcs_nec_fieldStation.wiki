@@ -12,24 +12,14 @@ This is the first step towards assembling the station. Note - all required tools
 
 **Instructions**
 
-| Step | Description |
-| ---- | ----------- |
-| 1 | Using a **T-15 bit + screwdriver**, detach fan shroud+guard for lower/upper fans. <br><br> Dispose of original screws |
-| 2 | Using a **drill with a 5/32” drill bit**, widen the holes on the fan shroud to accommodate #8 screw. *Be sure not to drill fully through the shroud, only a depth of ¼” is needed!* |
-| 3 | Prep 2 fan assemblies. Order is (1) flexible fan screen, (2) hard fan guard, (3) fan, (4) fan filter. Have flush side of hard fan guard face out towards flexible screen.<br><br> Note fan arrows indicate direction. |
-| 4 | Place all 4 screws through the fan assembly holes, line assembly with screws up with the bottom fan. Verify that fan direction is set for intake.<br><br> Line the gray fan shroud up with the screws. Using a **philips head screwdriver**, install bottom fan assembly.<br><br> Tightening screws will cause the rubber gasket on the fan shroud to compress (which is needed to keep water out). <br><br> *Note: Do not overtighten screws as the fan shroud can strip. If that happens, I recommend installing brass heat-set inserts and using machine screws instead. |
-| 5 | Repeat steps for top fan assembly. Fan direction should be set for exhaust. |
-| 6 | Attach fan cable extenders (from the fan kit) to both fan wires. These are needed so the door can easily be opened/closed without disconnecting the fan | 
-
-**Fan Assembly Photos**
-
-| Step | Photo | Description |
-| ---- | ----- | ----------- |
-| 1 | ![IMG_8069](https://github.com/user-attachments/assets/64b57252-3e52-48f7-87eb-141b5e8026e2) | Exterior of enclosure with fan shroud and screens removed |
-| 3 | ![IMG_8072](https://github.com/user-attachments/assets/5a1d1c8c-89c5-4efc-8b02-4cb9cf93c176) | Fan assembly components: L->R = flexible fan screen, hard fan guard, fan, and fan filter |
-| 3 | <img width="387" height="643" alt="fan_arrows" src="https://github.com/user-attachments/assets/02eadd52-2264-47a5-a19a-fc0cb16f053d" /> | Fan with direction arrows. Arrows represent fan direction and rotation |
-| 4/5 | <img width="506" height="786" alt="Screenshot 2025-09-08 at 2 48 33 PM" src="https://github.com/user-attachments/assets/a4325923-988c-4ebd-a4d6-746c84ef98f8" /> | Fan shroud re-attached with gap indicating screws need to be tightened further. |
-
+| Step | Description | Step Overview | Photos |
+| ---- | ----------- | ------------- | ------ |
+| 1 | Using a **T-15 bit + screwdriver**, detach fan shroud+guard for lower/upper fans. <br><br> Dispose of original screws | Remove fan shrouds |
+| 2 | Using a **drill with a 5/32” drill bit**, widen the holes on the fan shroud to accommodate #8 screw. *Be sure not to drill fully through the shroud, only a depth of ¼” is needed!* | Prep. fan shrouds | ![IMG_8069](https://github.com/user-attachments/assets/c74c514a-5d7c-4a30-8c3d-20227241306a) ![IMG_8070](https://github.com/user-attachments/assets/436d4fe7-95ff-4228-85af-c77513aa9f85) |
+| 3 | Prep 2 fan assemblies. Order is (1) flexible fan screen, (2) hard fan guard, (3) fan, (4) fan filter. Have flush side of hard fan guard face out towards flexible screen.<br><br> Note fan arrows indicate direction. | Build fan assemblies | ![IMG_8072](https://github.com/user-attachments/assets/d5912f1c-7ae0-47d2-afe8-548c9a4d3c84) ![IMG_8071](https://github.com/user-attachments/assets/cda44934-1581-439a-9093-f2ca7265cae1) |
+| 4 | Place all 4 screws through the fan assembly holes, line assembly with screws up with the bottom fan. Verify that fan direction is set for intake.<br><br> Line the gray fan shroud up with the screws. Using a **philips head screwdriver**, install bottom fan assembly.<br><br> Tightening screws will cause the rubber gasket on the fan shroud to compress (which is needed to keep water out, view difference between left and right photos). <br><br> *Note: Do not overtighten screws as the fan shroud can strip. If that happens, I recommend installing brass heat-set inserts and using machine screws instead. | Install fan assemblies | ![IMG_8076](https://github.com/user-attachments/assets/57209c4b-fcd3-4f9f-a19e-19a8d1b51838) ![IMG_8351](https://github.com/user-attachments/assets/c4e8bb76-693a-4e99-bf8f-e2390e096715) |
+| 5 | Repeat steps for top fan assembly. Fan direction should be set for exhaust. | 
+| 6 | Attach fan cable extenders (from the fan kit) to both fan wires. These are needed so the door can easily be opened/closed without disconnecting the fan |  | ![IMG_8078](https://github.com/user-attachments/assets/cfc67261-7e8d-4bcc-b756-06646f0df8d5) | 
 
 ***
 
@@ -66,34 +56,20 @@ During this step we will prepare, configure, and install the station box's botto
 
 ### Station Access Panel Assembly
 
-| Step | Description |
-| ---- | ----------- |
-| 1 | Remove nut from Bulgin USB connector, exposing rubber gasket. Notice keyed notch at top of the connector (and mating notch on station panel) <br><br> Place Bulgin connector in the USB slot of station bottom panel, lining notches up. Rubber gasket should be on the inside of the panel.<br><br> Slip connector cap onto the bulgin connector. Suggest orienting the cap so it flips up. <br><br> Hand screw nut onto connector, locking both the connector and the cap to the station bottom plate. <br><br> Using **channel locks**, further tighten the nut, further sealing the connector. Be careful not to scrap the aluminum bottom panel. |
-| 2 | Repeat actions in step 1, but for Bulgin HDMI connector |
-| 3 | Remove larger cable gland from package. Be careful, there is a small rubber washer that is included.<br><br>Install small rubber washer onto bottom side of cable gland (there is a small divet where the washer seats).<br><br>Place cable gland in data port. Hand tighten the nut on opposite side of panel. Using a **15/16”** wrench, further tighten washer. Use care not to scrap the station panel.<br><br> **Note: insufficiently tightened cable glands will become loose when install cords**
-| 4 | Repeat actions in step 3, installing the smaller cable gland in the aux port | 
+| Step | Description | Step Overview | Photos |
+| ---- | ----------- | ------------- | ------ |
+| 1 | Remove nut from Bulgin USB connector, exposing rubber gasket. Notice keyed notch at top of the connector (and mating notch on station panel) <br><br> Place Bulgin connector in the USB slot of station bottom panel, lining notches up. Rubber gasket should be on the inside of the panel.<br><br> Slip connector cap onto the bulgin connector. Suggest orienting the cap so it flips up. <br><br> Hand screw nut onto connector, locking both the connector and the cap to the station bottom plate. <br><br> Using **channel locks**, further tighten the nut, further sealing the connector. Be careful not to scrap the aluminum bottom panel. | Install Bulgin connectors |![panel_notch](https://github.com/user-attachments/assets/c0b4b887-d7ee-4d17-b6f8-bebd39e8eba9) ![IMG_8083](https://github.com/user-attachments/assets/f44f78cb-dee3-4d67-a499-36c75d9a6f12) |
+| 2 | Repeat actions in step 1, but for Bulgin HDMI connector | 
+| 3 | Remove larger cable gland from package. Be careful, there is a small rubber washer that is included.<br><br>Install small rubber washer onto bottom side of cable gland (there is a small divet where the washer seats).<br><br>Place cable gland in data port. Hand tighten the nut on opposite side of panel. Using a **15/16”** wrench, further tighten washer. Use care not to scrap the station panel.<br><br> **Note: insufficiently tightened cable glands will become loose when install cords** | Install cable glands |
+| 4 | Repeat actions in step 3, installing the smaller cable gland in the aux port |
 | 5 | Repeat actions in step 3, installing the smaller cable gland in the ext port |
-| 6 | Repeat actions in step 3, installing the larger cable gland in the power port |
-| 7 | Remove swagelok nut and washer from bulkhead. Be careful not to loose ferrule and lock washer inside of the nut assembly, set this aside for a later step.<br><br>Place bulkhead in 400ppm port. Hand tighten washer on back side of the panel. Using **7/16” and ½” wrenches**, tighten washer, securing bulkhead to panel. |
-| 8 | Repeat step 7, but for 600ppm port |
-| 9 | Crimp swagelok nut from bulkhead to SS-2-TA-1-2 tube fitting to NPT fitting using a **table vice, 7/16” wrench**, and swagelok tee.<br><br>Remove blue cover from NPT side of the fitting. Wrap NPT side twice with **teflon tape**.<br><br>Place valve bulkhead in the table vice. Tighten swagelok fitting to valve bulkhead using a **7/16” wrench**.<br><br>Select 1 EV-2M-12 valve. Install and hand tighten valve on top port.<br><br>Install 1 1/16” clippard hose barb on back side of the manifold (placing rubber gasket first). Tighten barb to manifold using **¼” wrench**.<br><br>Using a **7/16” wrench((, attach manifold to 400ppm swagelok bulkhead. *DO NOT OVERTIGHTEN THIS SWAGELOK CONNECTION*
-| 10 | Repeat step 9, but for 600ppm bulkhead |
-| 11 | Place gasket on underside of the panel. Line up with holes.<br><br>Take 2 SS 4-40 ½” screws, place them in upper 2 corners. These are used to help hold the panel and gasket in place. Install the panel.<br><br>Install washer, then lock nut on 2 screws. Using a **phillips head screwdriver and ¼” wrench**, tighten screws to hold panel in place. *DO NOT TIGHTEN SCREWS FULLY YET.*
-| 12 | Repeat process for remaining screws. You will need to move the gasket around slightly to get screws through the holes (which is why you don’t want the panel too tight at this point). *AT THIS POINT ONLY HAND TIGHTEN THEM.*<br><br>Once all are installed, repeat process from step 11. Fully tighten all screws at this point. Gasket will slightly compress when tight enough.<br><br> *NOTE: SCREWS MAY STRIP WHILE INSTALLING THEM. USE A GOOD SCREWDRIVER* <br><br>*ADDITIONALLY - IT IS VERY EASY TO STRIP THE LOCK NUTS. IF IT DOESN’T FEEL RIGHT, STOP, OTHERWISE YOU WILL NEED TO CUT THEM WITH A HACKSAW*
-
-### Station Access Panel Assembly Photos
-
-| Step | Photo | Description |
-| ---- | ----- | ----------- |
-| 1 | <img width="502" height="367" alt="bottom_panel_notch" src="https://github.com/user-attachments/assets/9134b15d-0f7e-4e91-b428-678521d625ac" /> | Red arrow indicates proper alignment with notches. |
-| 1 | ![IMG_8083](https://github.com/user-attachments/assets/bec02c37-6571-41f5-87c9-fcf990f246e8) | Tightning the Bulgin connector using *channel locks*. |
-| 6 | <img width="354" height="316" alt="panel_without_swagelok" src="https://github.com/user-attachments/assets/0dde9700-f8e9-460f-a30a-299ee9d65b0b" /> | Panel with all Bulgin connectors and cable glands installed |
-| 9 | <img width="236" height="223" alt="valve_manifold_assembly" src="https://github.com/user-attachments/assets/14c98871-1940-4e3d-ab1b-c3dc2fe4606d" /> | Fully-assembled valve manifold |
-| 10 | <img width="415" height="460" alt="fully_assembled_panel_side" src="https://github.com/user-attachments/assets/c097ff67-6517-447f-8d4d-1f4714260ab4" /> | Fully-assembled panel, side view |
-| 11 | ![IMG_8181](https://github.com/user-attachments/assets/4c1dab1d-57a1-4daf-8096-f61cb1057271) | Elastomer gasket seal lined up with the panel. Both panel and gasket are mounted to the exterior of the box. |
-| 12 | ![IMG_8184](https://github.com/user-attachments/assets/aded7e0e-12a4-4e77-9b11-0efef29b3a8c) | Interior view, panel fully attached to the station box | 
-| 12 | ![IMG_8185](https://github.com/user-attachments/assets/464f485e-c660-48e5-9c04-6ce50b69c5f7) | Exterior view, panel fully attached to the station box |
-
+| 6 | Repeat actions in step 3, installing the larger cable gland in the power port |  | ![IMG_8084](https://github.com/user-attachments/assets/7552ac67-6ce7-4dbf-9a5a-866cc893ae6b) |
+| 7 | Remove swagelok nut and washer from bulkhead. Be careful not to loose ferrule and lock washer inside of the nut assembly, set this aside for a later step.<br><br>Place bulkhead in 400ppm port. Hand tighten washer on back side of the panel. Using **7/16” and ½” wrenches**, tighten washer, securing bulkhead to panel. | Attach Swagelok bulkheads to panel | ![IMG_8086](https://github.com/user-attachments/assets/039d3bd1-202b-4508-b39f-7cd3c0c02827) |
+| 8 | Repeat step 7, but for 600ppm port | 
+| 9 | Crimp swagelok nut from bulkhead to SS-2-TA-1-2 tube fitting to NPT fitting using a **table vice, 7/16” wrench**, and swagelok tee.<br><br>Remove blue cover from NPT side of the fitting. Wrap NPT side twice with **teflon tape**.<br><br>Place valve bulkhead in the table vice. Tighten swagelok fitting to valve bulkhead using a **7/16” wrench**.<br><br>Select 1 EV-2M-12 valve. Install and hand tighten valve on top port.<br><br>Install 1 1/16” clippard hose barb on back side of the manifold (placing rubber gasket first). Tighten barb to manifold using **¼” wrench**.<br><br>Using a **7/16” wrench((, attach manifold to 400ppm swagelok bulkhead. *DO NOT OVERTIGHTEN THIS SWAGELOK CONNECTION* | Build valve assemblies |![IMG_8090](https://github.com/user-attachments/assets/07f681be-8727-489d-bcd2-d741c8343251) |
+| 10 | Repeat step 9, but for 600ppm bulkhead | | ![IMG_8092](https://github.com/user-attachments/assets/1dd2c9ac-345f-4425-ad58-3dcf0a908ba9) |
+| 11 | Place gasket on underside of the panel. Line up with holes.<br><br>Take 2 SS 4-40 ½” screws, place them in upper 2 corners. These are used to help hold the panel and gasket in place. Install the panel.<br><br>Install washer, then lock nut on 2 screws. Using a **phillips head screwdriver and ¼” wrench**, tighten screws to hold panel in place. *DO NOT TIGHTEN SCREWS FULLY YET.* | Prep. panel for mounting | ![IMG_8181](https://github.com/user-attachments/assets/bfc15be6-c3d7-4475-a8b5-fd0ff2a183c8) ![IMG_8184](https://github.com/user-attachments/assets/fb49983a-11cf-4374-bde1-4373099e6d8a) |
+| 12 | Repeat process for remaining screws. You will need to move the gasket around slightly to get screws through the holes (which is why you don’t want the panel too tight at this point). *AT THIS POINT ONLY HAND TIGHTEN THEM.*<br><br>Once all are installed, repeat process from step 11. Fully tighten all screws at this point. Gasket will slightly compress when tight enough.<br><br> *NOTE: SCREWS MAY STRIP WHILE INSTALLING THEM. USE A GOOD SCREWDRIVER* <br><br>*ADDITIONALLY - IT IS VERY EASY TO STRIP THE LOCK NUTS. IF IT DOESN’T FEEL RIGHT, STOP, OTHERWISE YOU WILL NEED TO CUT THEM WITH A HACKSAW* | | ![IMG_8185](https://github.com/user-attachments/assets/aba11719-540c-4d0f-9f3e-fed0a7a6c85f) |
 
 ***
 
