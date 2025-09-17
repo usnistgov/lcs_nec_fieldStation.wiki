@@ -1,14 +1,20 @@
-*Currently In Progress*
-
-This is where a full description of the system will live.
+This low-cost air quality monitor is designed as a scalable, 2-part system that can be easily modified or upgraded as sensors or sensing needs evolve. This design is comprised of the **station box** which contains all sensors and necessary electronics, and the **calibration box**, which stores the reference gases needed for real-time calibrations. *If calibrations are not needed for the CO2 sensors, the system may be operated with only the station box*. For a detailed components list, please see the [System Supplies](https://github.com/usnistgov/lcs_nec_fieldStation/wiki/System-Supplies) section.
 
 ## Station Box
 
 ### Station Box Overview
 
-> <img width="1331" height="903" alt="Screenshot 2025-09-16 at 1 28 17 PM" src="https://github.com/user-attachments/assets/e1928dff-debc-4b21-919d-e558d9541835" /> Birds-eye view of an assembled Generation 4 station (without the supporting SHT-31 external temperature/humidity probe.
+Below are birds-eye images highlighting different components of the station box. Be sure to familiarize yourself with these components before assembling any station from scratch. Note that not all components are labeled or visible.
 
-> <img width="1152" height="687" alt="Screenshot 2025-09-16 at 1 42 36 PM" src="https://github.com/user-attachments/assets/a1a808aa-b4dc-4ffd-b445-2218132b199b" /> Station bottom view
+<img width="749" height="463" alt="stn_box_birdseye" src="https://github.com/user-attachments/assets/ea15ba35-063a-4a3f-8138-4c76b8f153e2" /> <br>
+Birds-eye view of an assembled Generation 4 station (without the supporting SHT-31 external temperature/humidity probe.
+
+<br>
+
+<img width="648" height="386" alt="access_panel_birdseye" src="https://github.com/user-attachments/assets/e2ac2123-827b-4273-981a-1ec79e0ac6ef" /> <br>
+Station bottom view
+
+<br>
 
 | Number | Component |
 | ------ | --------- |
@@ -42,14 +48,28 @@ This is where a full description of the system will live.
 
 ### Station Box Functionality
 
-Current version is
-| Parameter Measured | Sensor | Location |
-| ------------------ | ------ | -------- |
+Current Generation 4 stations are designed to measure with the following sensors:
+| Sensor | Parameter(s) Measured | Sensor Location |
+| ------ | --------------------- | --------------- |
+| TMP117 | Temperature | Stn. box |
+| BME280 | Temperature/Pressure/Relative Humidity | Stn. box |
+| SHT31 | Temperature/Relative Humidity | External rad. shield |
+| K96 | CO2/Water Vapor | Stn. Box |
 
-Other functionality includes:
+Generation 4 stations use the following on-board logic or GPIO pins for the following functionality:
+| Functionality | Component or GPIO Pin |
+| ------------- | --------- |
+| Enclosure circulation fan control/measurement | EMC2303 (i2c addr. 0x2E) |
+| RPi CPU fan control/measurement | EMC2303 (i2c addr. 0x2F) |
+| Solenoid Valve 1 (400 ppm) control | GPIO 20 |
+| Solenoid Valve 2 (600 ppm) control | GPIO 21 | 
+| Solenoid Valve 3 (switcher) control | GPIO 12 |
+| Status Screen toggle control | GPIO06 |
+| Emergency shutdown toggle | GPIO13 |
 
-Station is designed for future expansion/innovation
-Both current and future features
+Understanding that measurement needs and approaches may change over time, Generation 4 motherboards and daugtherboards were designed dedicated headers for the following expansion capabilities:
+* +12V/GND/GPIO pins to interface with a **custom board** to control a *diaphragm pump* for sampling line-based measurement approaches
+* +12V/GND/i2c pins to interface with a **custom board** to mount/control *4 air quality sensors*
 
 ## Calibration Box
 
