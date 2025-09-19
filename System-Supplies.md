@@ -2,9 +2,8 @@ Below is a list of both custom and COTS (commercial off-the-shelf) supplies need
 * NOTE: References are made to certain commercially available products, manufacturers, or vendors in this Wiki to adequately specify the experimental procedures involved. Such identification does not imply the recommendation or endorsement by NIST, nor does it imply that these products, manufactures, or vendors are the best for the purpose identified.
 
 ## Master Components List
-_Here is where a link to the master excel inventory spreadsheet will be for users to purchase supplies_
 
-The components spreadsheet is broken down based on where the component lives in the system, and how it might be used. If building your own system, please consider the use case (i.e. desired accuracy, need for real-time calibrations, etc.) before ordering components.
+A complete spreadsheet with 2025 pricing for the system can be downloaded [here](https://github.com/user-attachments/files/22432642/G4.Station.Parts.List.xlsx.zip). The components spreadsheet is broken down based on where the component lives in the system, and how it might be used. If building your own system, please consider the use case (i.e. desired accuracy, need for real-time calibrations, etc.) before ordering components.
 
 ## Electronics Components
 Below are the electronic KiCad files used to manufacture electronics for the boards. These boards contain surface mount electronics and can be manufactured by a board house with pick-and-place capabilities (we previously used FlashPCB).
@@ -35,7 +34,7 @@ Given the unique needs of these stations, a variety of custom components are use
 | [Anodized Aluminum Stn. Box Bottom Panel](https://github.com/user-attachments/files/22257491/station_bottom_panel.zip) | 1 | These were ordered from FrontPanelExpress, 2mm thickness |
 | [Elastomer Stn. Box Bottom Panel Gasket](https://github.com/user-attachments/files/22257544/station_panel_gasket.zip) | 1 | These were ordered from Xometry.com, manufactured using 0.0625in Neoprene Smooth Black, Hardness: 30A |
 | [Switcher Valve Mount](https://github.com/user-attachments/files/22257589/switcher_valve_mount.zip) | 1 | These were ordered from Xometry, using .063" 6061 aluminum |
-| 3D Printed Calibration Cap |  |  |
+| [3D Printed Calibration Cap](https://github.com/user-attachments/files/22432692/calibration_cap.zip) | 3 | I recommend printing these with PLA or PETG with a 0.2mm layer height or smaller |
 | [Cord Grip Covers](https://github.com/user-attachments/files/22276630/cord_grip_covers.zip) | TBD | These can be used to plug up unused cord grip covers. I recommend printing them with PETG, ABS, or ASA as they handle the elements better than PETG. |
 | [Stn. Box Mounting Plate](https://github.com/user-attachments/files/22276733/stn_box_mounting_plate.zip) | 2 | These were ordered from Xometry.com, manufactured using 1/8" 304 stainless steel |
 
@@ -44,5 +43,5 @@ Given the unique needs of these stations, a variety of custom components are use
 | --------- | -------- | ------------------ |
 | [Anodized Aluminum Cal. Box Panel](https://github.com/user-attachments/files/22276893/cal_box_panel.fpd.zip) | 1 | These were ordered from FrontPanelExpress, 2mm thickness |
 | [Elastomer Cal. Box Bottom Panel Gasket](https://github.com/user-attachments/files/22276839/cal_box_elastomer_gasket.zip) | 1 | These were ordered from Xometry.com, manufactured using 0.0625in Neoprene Smooth Black, Hardness: 30A |
-| Cal. Box Panel Shroud | 1 |  |
+| [Cal. Box Panel Shroud ](https://github.com/user-attachments/files/22432710/cal_box_shroud.zip) | 1 | I recommend printing these in PETG or ASA. |
 | [Cord Grip Covers](https://github.com/user-attachments/files/22276630/cord_grip_covers.zip) | TBD | These can be used to plug up unused cord grip covers. I recommend printing them with PETG, ABS, or ASA as they handle the elements better than PETG. |
