@@ -14,7 +14,12 @@ During this section we will cut out the space and drill mounting holes for the a
 | 5 | Fit the hole pattern stencil into the cutout. Use the jigsaw to adjust the sizing as necessary. <br><br> Then, using a **drill with a 1/8" drill bit**, drill out the holes using the stencil | Prep. panel mounting points | 
 
 
+***
+
+
 ## Mounting Cylinder Brackets
+
+During this section we will mount cylinder brackets inside of the enclosure.
 
 **Required Supplies**
 | Part | Quantity |
@@ -32,9 +37,13 @@ During this section we will cut out the space and drill mounting holes for the a
 | 3 | Drill out mounting holes using a **drill and 5/16" drill bit** | Drill bracket mounting holes |
 | 4 | Prep. bolts to mount cylinder brackets to the enclosure. The assembly order is bolt->washer->bracket->(x3)washers->enclosure->washer->locknut <br><br>  **Note: The three washers between the bracket and enclosure are used to provide spacing so the cylinder straps can move freely.** <br><br>Use **2 7/16" wrenches** to tighten bracket to the enclosure | Attach cylinder brackets to enclosure | ![IMG_8359](https://github.com/user-attachments/assets/18e18951-da63-4c7e-af28-d5e039ad516c) ![IMG_8362](https://github.com/user-attachments/assets/cac4e9b7-d893-44c1-9cb0-e45e08465d6d) |
 
+
+***
+
+
 ## Calibration Box Panel Assembly
 
-*Note: At this point only the bulkheads are used on this panel. USB and panel connectors were intended to be used to monitor tank pressure and calibration box temperature.*
+During this step we will populate the cal. box access/service panel. *Note: At this point only the bulkheads are used on this panel. USB and panel connectors were intended to be used to monitor tank pressure and calibration box temperature.*
 
 **Required Supplies**
 | Part | Quantity |
@@ -59,9 +68,15 @@ During this section we will cut out the space and drill mounting holes for the a
 | 5 | Repeat step 4 for 600 ppm bulkhead | | ![IMG_8365](https://github.com/user-attachments/assets/1f39d262-1bd5-4768-864c-0dcd3bdbc01b) |
 | 6 | Create assembly for the access panel. Shroud->Panel->Elastomer Gasket->Enclosure.<br><br> Install 4-40 3/4" screws in the 4 corners, carefully lining up hole patterns for the elastomer gasket. Line up with enclosure hole patterns. Hand screw lock nuts securing the panel into place. <br><br> Using a **phillips head screwdriver and ¼” wrench** , slightly tigthen the bolts to hold into place. **DO NOT TIGHTEN FULLY YET**. <br><br> Install the remaining 4-40 3/4" screws around the fan shroud, and install the 4-40 1/2" screw on the bottom. Fully tighten all screws using a **phillips head screwdriver and ¼” wrench** | Install panel onto enclosure | ![IMG_8382](https://github.com/user-attachments/assets/66389d70-24d8-4db6-a276-4b6cf6123483) ![IMG_8381](https://github.com/user-attachments/assets/b52aa934-aa03-4090-9640-17fe113d3644)
 
+
+***
+
+
 ## Gas Distribution System Assembly
 
 ### Assemble Enclosure Gas Tubing
+
+During this step we will assemble the tubing used to connect gas cylinders to the access/service panel.
 
 Swagelok Quick Connects are used throughout the system to improve field serviceability, leak-resistance, and connection lifetime. These are present for detaching lines from the regulators and connecting calibration and station boxes together. Depending on user preference other types of fittings may be used, but consider the lifetime/frequency they will need to be disconnected from their source.
 
@@ -85,7 +100,7 @@ Swagelok Quick Connects are used throughout the system to improve field servicea
 
 ### Assemble Exterior Gas Distribution Lines
 
-Suggested configuration provides ~ 4' of distribution line between the station and calibration boxes. This length was selected based on the design/deployment of our systems. Longer lengths of tubing may also be used if necessary.
+During this step we will assemble the tubing used to connect the station and calibration boxes together. Suggested configuration provides ~ 4' of distribution line between the station and calibration boxes. This length was selected based on the design/deployment of our systems. Longer lengths of tubing may also be used if necessary.
 
 **Required Supplies**
 | Part | Quantity |
