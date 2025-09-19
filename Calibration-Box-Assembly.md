@@ -1,8 +1,8 @@
-*Calibration Box Instructions In Progress*
-
 ## Cutting Out Access Panel Hole
 
-These boxes are either made from polycarbonate or reinforced fiberglass. Respiratory care should be taken when cutting panel holes in boxes.
+During this section we will cut out the space and drill mounting holes for the access/service panel. These boxes are either made from polycarbonate or reinforced fiberglass. Exercise respiratory caution when cutting panel holes in the boxes.
+
+**Skip this step if receiving a GHG Center Kit**
 
 **Instructions**
 | Step | Description | Step Overview | Photos |
@@ -11,7 +11,7 @@ These boxes are either made from polycarbonate or reinforced fiberglass. Respira
 | 2 | Measure 1 7/8" from the edge of the enclosure, place 2 marks roughly 1/3rd and 2/3rd of the way down the enclosure. Also measure 1 1/2" from the upper lip of the enclosure, make a mark.<br><br> Line the stencil up with these marks. They should be on the inside top and inside right of the enclosure. Using the stencil, trace a box. | Prep. cutout surface |
 | 3 | Using a **drill and 5/16" bit**, drill out the 4 corners of the box. These will be the turnaround points for the jigsaw | Cut turnaround points | ![IMG_8369](https://github.com/user-attachments/assets/ece0e45f-b5a4-47cb-9554-2a538858feb4) |
 | 4 | Using a **jigsaw**, cut out the panel | Cut opening for access panel | ![IMG_8372](https://github.com/user-attachments/assets/3be05411-a86b-495b-a329-891c8fe78e6d) |
-| 5 | Fit hole pattern stencil into the cutout. Adjust sizing with **jigsaw** as necessary. <br><br> Using a **dril and 1/8" drill bit**, drill out the holes using the stencil. | Prep. panel mounting points | 
+| 5 | Fit the hole pattern stencil into the cutout. Use the jigsaw to adjust the sizing as necessary. <br><br> Then, using a **drill with a 1/8" drill bit**, drill out the holes using the stencil | Prep. panel mounting points | 
 
 
 ## Mounting Cylinder Brackets
@@ -30,7 +30,7 @@ These boxes are either made from polycarbonate or reinforced fiberglass. Respira
 | 1 | Grab 2 cylinder brackets. Align edge of brackets up with the left edge in the recessed portion of the enclosure. <br><br> Measure 5" and 9 1/2" from the bottom edge of the recessed portion of the enclosure. Mark locations and move brackets so the top of the bracket lines up with the mark.<br><br> Holding brackets steady, locate the 2 mounting holes on the cylinder bracket. Mark holes for upper and lower brackets. Using a **spring punch**, make small indentations at the center of each | Prep. left cylinder brackets |![IMG_8357](https://github.com/user-attachments/assets/8347b83c-749c-4bc8-a2f1-03d741bb74fe) |
 | 2 | Repeat process for right cylinder brackets, using the same heights. Brackets should be 8 3/4" from the edge of the left cylinder brackets | Prep. right cylinder brackets | ![IMG_8358](https://github.com/user-attachments/assets/42ea5f11-b244-41e8-a435-b7efa5409cc4) |
 | 3 | Drill out mounting holes using a **drill and 5/16" drill bit** | Drill bracket mounting holes |
-| 4 | Prep. bolts to mount cylinder brackets to the enclosure. The assembly order is bolt->washer->bracket->(x3)washers->enclosure->washer->locknut <br><br>**x3 washers are used between the bracket and enclosure to provide spacing so the cylinder straps can move freely.** <br><br>Use **2 7/16" wrenches** to tighten bracket to the enclosure | Attach cylinder brackets to enclosure | ![IMG_8359](https://github.com/user-attachments/assets/18e18951-da63-4c7e-af28-d5e039ad516c) ![IMG_8362](https://github.com/user-attachments/assets/cac4e9b7-d893-44c1-9cb0-e45e08465d6d) |
+| 4 | Prep. bolts to mount cylinder brackets to the enclosure. The assembly order is bolt->washer->bracket->(x3)washers->enclosure->washer->locknut <br><br>  **Note: The three washers between the bracket and enclosure are used to provide spacing so the cylinder straps can move freely.** <br><br>Use **2 7/16" wrenches** to tighten bracket to the enclosure | Attach cylinder brackets to enclosure | ![IMG_8359](https://github.com/user-attachments/assets/18e18951-da63-4c7e-af28-d5e039ad516c) ![IMG_8362](https://github.com/user-attachments/assets/cac4e9b7-d893-44c1-9cb0-e45e08465d6d) |
 
 ## Calibration Box Panel Assembly
 
@@ -40,7 +40,7 @@ These boxes are either made from polycarbonate or reinforced fiberglass. Respira
 | Part | Quantity |
 | ---- | -------- |
 | Custom cal. box access panel | 1 |
-| Bulgin Bucaneer USB Bulkhead | 1 |
+| Bulgin Buccaneer USB Bulkhead | 1 |
 | Swagelok Quick-Connect Bulkhead | 2 |
 | 0.08" - 0.24" Cable Gland **AND** mating cord grip cover| 1 |
 | 0.2" - 0.39" Cable Gland **AND** mating cord grip cover | 1 |
@@ -52,14 +52,16 @@ These boxes are either made from polycarbonate or reinforced fiberglass. Respira
 **Instructions**
 | Step | Description | Step Overview | Photos |
 | ---- | ----------- | ------------- | ------ |
-| 1 | Remove nut from Bulgin USB connector, exposing rubber gasket. Notice keyed notch at top of the connector (and mating notch on station panel) <br><br> Place Bulgin connector in the USB slot of station bottom panel, lining notches up. Rubber gasket should be on the inside of the panel.<br><br> Slip connector cap onto the bulgin connector. Suggest orienting the cap so it flips up. <br><br> Hand screw nut onto connector, locking both the connector and the cap to the station bottom plate. <br><br> Using **channel locks**, further tighten the nut, further sealing the connector. Be careful not to scrap the aluminum bottom panel. | Install Bulgin connectors |
+| 1 | Remove the nut from the Bulgin USB connector to expose the rubber gasket. Note the keyed notch at the top of the connector (and the mating notch on the station panel). <br><br> Place the Bulgin connector in the USB slot of the station bottom panel, aligning the notches. The rubber gasket should be on the inside of the panel. Slip the connector cap onto the Bulgin connector; it is suggested to orient the cap so it flips up. Hand-screw the nut onto the connector, locking both the connector and the cap to the station bottom plate.<br><br> Using **channel locks**, further tighten the nut to fully seal the connector. Be careful not to scrape the aluminum bottom panel. | Install Bulgin connectors |
 | 2 | Remove 0.08" - 0.24" gland from package. Be careful, there is a small rubber washer that is included.<br><br>Install small rubber washer onto bottom side of cable gland (there is a small divet where the washer seats).<br><br>Place cable gland in data port. Hand tighten the nut on opposite side of panel. Using a **15/16”** wrench, further tighten washer. Use care not to scrap the access panel.<br><br> **Note: insufficiently tightened cable glands will become loose when install cords** <br><br>Install mating cord grip cover. | Install AUX 1 cable gland |
 | 3 | Remove .2" - 0.39" gland from package. Be careful, there is a small rubber washer that is included.<br><br>Install small rubber washer onto bottom side of cable gland (there is a small divet where the washer seats).<br><br>Place cable gland in data port. Hand tighten the nut on opposite side of panel. Using a **15/16”** wrench, further tighten washer. Use care not to scrap the station panel.<br><br> **Note: insufficiently tightened cable glands will become loose when install cords**<br><br>Install mating cord grip cover. | Install AUX 3 cable gland |
 | 4 | Remove Swagelok nut and washer from bulkhead. Be careful not to loose ferrule and lock washer inside of the nut assembly, set this aside for a later step.<br><br>Place bulkhead in 400ppm port. Hand tighten washer on back side of the panel. Using **7/16” and ½” wrenches**, tighten washer, securing bulkhead to panel. | Attach Swagelok bulkhead to panel |
 | 5 | Repeat step 4 for 600 ppm bulkhead | | ![IMG_8365](https://github.com/user-attachments/assets/1f39d262-1bd5-4768-864c-0dcd3bdbc01b) |
 | 6 | Create assembly for the access panel. Shroud->Panel->Elastomer Gasket->Enclosure.<br><br> Install 4-40 3/4" screws in the 4 corners, carefully lining up hole patterns for the elastomer gasket. Line up with enclosure hole patterns. Hand screw lock nuts securing the panel into place. <br><br> Using a **phillips head screwdriver and ¼” wrench** , slightly tigthen the bolts to hold into place. **DO NOT TIGHTEN FULLY YET**. <br><br> Install the remaining 4-40 3/4" screws around the fan shroud, and install the 4-40 1/2" screw on the bottom. Fully tighten all screws using a **phillips head screwdriver and ¼” wrench** | Install panel onto enclosure | ![IMG_8382](https://github.com/user-attachments/assets/66389d70-24d8-4db6-a276-4b6cf6123483) ![IMG_8381](https://github.com/user-attachments/assets/b52aa934-aa03-4090-9640-17fe113d3644)
 
-## Assembly Enclosure Gas Tubing
+## Gas Distribution System Assembly
+
+### Assemble Enclosure Gas Tubing
 
 Swagelok Quick Connects are used throughout the system to improve field serviceability, leak-resistance, and connection lifetime. These are present for detaching lines from the regulators and connecting calibration and station boxes together. Depending on user preference other types of fittings may be used, but consider the lifetime/frequency they will need to be disconnected from their source.
 
@@ -81,7 +83,7 @@ Swagelok Quick Connects are used throughout the system to improve field servicea
 | 4 | Repeat step 4, but marking at ~ 22". | Install 400 ppm line | ![IMG_8391](https://github.com/user-attachments/assets/1ab0420d-d1c9-4b37-b8a4-11e9d2429aa5) |
 | 5 | At this point you will pressurize and leak-check the line assemblies. Techniques best determined by users equipment, etc. | Leak-check assemblies |
 
-## Assemble Gas Distribution Lines
+### Assemble Exterior Gas Distribution Lines
 
 Suggested configuration provides ~ 4' of distribution line between the station and calibration boxes. This length was selected based on the design/deployment of our systems. Longer lengths of tubing may also be used if necessary.
 
