@@ -7,7 +7,7 @@ This low-cost air quality monitor is designed as a scalable, 2-part system that 
 Below are birds-eye images highlighting different components of the station box. Be sure to familiarize yourself with these components before assembling any station from scratch. Note that not all components are labeled or visible.
 
 <img width="749" height="463" alt="stn_box_birdseye" src="https://github.com/user-attachments/assets/ea15ba35-063a-4a3f-8138-4c76b8f153e2" /> <br>
-Birds-eye view of an assembled Generation 4 station (without the supporting SHT-31 external temperature/humidity probe.
+Birds-eye view of an assembled Generation 4 station (without the supporting SHT-31 external temperature/humidity probe).
 
 <br>
 
@@ -64,16 +64,28 @@ Generation 4 stations use the following on-board logic or GPIO pins for the foll
 | Solenoid Valve 1 (400 ppm) control | GPIO 20 |
 | Solenoid Valve 2 (600 ppm) control | GPIO 21 | 
 | Solenoid Valve 3 (switcher) control | GPIO 12 |
-| Status Screen toggle control | GPIO06 |
-| Emergency shutdown toggle | GPIO13 |
+| Status Screen toggle control | GPIO 06 |
+| Emergency shutdown toggle | GPIO 13 |
 
-Understanding that measurement needs and approaches may change over time, Generation 4 motherboards and daugtherboards were designed dedicated headers for the following expansion capabilities:
+Understanding that measurement needs and approaches may change over time, Generation 4 motherboards and daughterboards were designed dedicated headers for the following expansion capabilities:
 * +12V/GND/GPIO pins to interface with a **custom board** to control a *diaphragm pump* for sampling line-based measurement approaches
 * +12V/GND/i2c pins to interface with a **custom board** to mount/control *4 air quality sensors*
 
 ## Calibration Box
 
 ### Calibration Box Overview
-Will include a birds-eye photo of an assembled system, labeled with components
+![box_overview](https://github.com/user-attachments/assets/61f2da19-8b5d-4aab-b9e7-18872e11c938) <br>
+Birds-eye view of an assembled Generation 4 calibration box
 
-### Calibration Box Functionality
+![access_panel](https://github.com/user-attachments/assets/e082fdde-17ec-48a5-8561-607eb9772f4c) <br>
+Calibration box access panel
+
+| Number | Component |
+| ------ | --------- |
+| 1 | Bulgin Buccaneer USB bulkhead (currently not used) |
+| 2 | Aux 1 cord grip (currently not used) |
+| 3 | Swagelok Quickconnect bulkheads | 
+| 4 | Custom 3D printed access panel shroud |
+| 5 | Aux 2 cord grip (currently not used) |
+
+Note: At this point only the bulkheads are used on this panel. USB and panel connectors were intended to be used to monitor tank pressure and calibration box temperature.
