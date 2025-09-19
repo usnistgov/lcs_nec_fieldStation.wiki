@@ -1,6 +1,10 @@
+This section provides instructions for a full assembly of the *station box*. Some steps may be omitted if receiving a US Greenhouse Gas Center kit. It is recommended to review the bird's-eye view photos in the [System Description](https://github.com/usnistgov/lcs_nec_fieldStation/wiki/System-Description) page
+
+All tools required for steps are **bold**.
+
 ## Fan Assembly Installation
 
-This is the first step towards assembling the station. Note - all required tools for this step are **bold**
+During this step, we will mount the enclosure fans to the station box.
 
 **Required Supplies:**
 | Part | Quantity |
@@ -11,23 +15,49 @@ This is the first step towards assembling the station. Note - all required tools
 | #8 2" Wood Screws | 8 |
 
 **Instructions**
-
 | Step | Description | Step Overview | Photos |
 | ---- | ----------- | ------------- | ------ |
-| 1 | Using a **T-15 bit + screwdriver**, detach fan shroud+guard for lower/upper fans. <br><br> Dispose of original screws | Remove fan shrouds |
+| 1 | Using a **T-15 bit screwdriver**, detach fan shroud+guard for lower/upper fans. <br><br> Dispose of original screws. | Remove fan shrouds |
 | 2 | Using a **drill with a 5/32” drill bit**, widen the holes on the fan shroud to accommodate #8 screw. *Be sure not to drill fully through the shroud, only a depth of ¼” is needed!* | Prep. fan shrouds | ![IMG_8069](https://github.com/user-attachments/assets/c74c514a-5d7c-4a30-8c3d-20227241306a) ![IMG_8070](https://github.com/user-attachments/assets/436d4fe7-95ff-4228-85af-c77513aa9f85) |
-| 3 | Prep 2 fan assemblies. Order is (1) flexible fan screen, (2) hard fan guard, (3) fan, (4) fan filter. Have flush side of hard fan guard face out towards flexible screen.<br><br> Note fan arrows indicate direction. | Build fan assemblies | ![IMG_8072](https://github.com/user-attachments/assets/d5912f1c-7ae0-47d2-afe8-548c9a4d3c84) ![IMG_8071](https://github.com/user-attachments/assets/cda44934-1581-439a-9093-f2ca7265cae1) |
-| 4 | Place all 4 screws through the fan assembly holes, line assembly with screws up with the bottom fan. Verify that fan direction is set for intake.<br><br> Line the gray fan shroud up with the screws. Using a **philips head screwdriver**, install bottom fan assembly.<br><br> Tightening screws will cause the rubber gasket on the fan shroud to compress (which is needed to keep water out, view difference between left and right photos). <br><br> *Note: Do not overtighten screws as the fan shroud can strip. If that happens, I recommend installing brass heat-set inserts and using machine screws instead. | Install fan assemblies | ![IMG_8076](https://github.com/user-attachments/assets/57209c4b-fcd3-4f9f-a19e-19a8d1b51838) ![IMG_8351](https://github.com/user-attachments/assets/c4e8bb76-693a-4e99-bf8f-e2390e096715) |
-| 5 | Repeat steps for top fan assembly. Fan direction should be set for exhaust. | 
-| 6 | Attach fan cable extenders (from the fan kit) to both fan wires. These are needed so the door can easily be opened/closed without disconnecting the fan |  | ![IMG_8078](https://github.com/user-attachments/assets/cfc67261-7e8d-4bcc-b756-06646f0df8d5) | 
+| 3 | Assemble two fan assemblies in the following order: (1) fan filter, (2) fan, (3) hard fan guard, and (4) flexible fan screen. Make sure the flush side of the hard fan guard faces the flexible screen. <br><br>*Note that the arrows on the fan indicate the direction of airflow.* | Build fan assemblies | ![IMG_8072](https://github.com/user-attachments/assets/d5912f1c-7ae0-47d2-afe8-548c9a4d3c84) ![IMG_8071](https://github.com/user-attachments/assets/cda44934-1581-439a-9093-f2ca7265cae1) |
+| 4 | Place all 4 screws through the fan assembly holes, line assembly with screws up with the bottom fan. Verify that fan direction is set for intake.<br><br> Line the gray fan shroud up with the screws. Using a **philips head screwdriver**, install bottom fan assembly.<br><br> Tightening screws will cause the rubber gasket on the fan shroud to compress (which is needed to keep water out, view difference between left and right photos). <br><br> *Note: Do not overtighten screws as the fan shroud can strip. If that happens, I recommend installing brass heat-set inserts and using machine screws instead.* | Install intake fan | ![IMG_8076](https://github.com/user-attachments/assets/57209c4b-fcd3-4f9f-a19e-19a8d1b51838) ![IMG_8351](https://github.com/user-attachments/assets/c4e8bb76-693a-4e99-bf8f-e2390e096715) |
+| 5 | Repeat steps for top fan assembly. Fan direction should be set for exhaust. | Install exhaust fan |
+| 6 | Attach fan cable extenders (from the fan kit) to both fan wires. These are needed so the door can easily be opened/closed without disconnecting the fan. | Attach fan extender cables | ![IMG_8078](https://github.com/user-attachments/assets/cfc67261-7e8d-4bcc-b756-06646f0df8d5) | 
 
 ***
 
 
-## Station Bottom Panel Assembly
+## Station Bottom Panel Assembly 
 
-During this step we will prepare, configure, and install the station box's bottom access panel.
+### Station Panel Cutout
 
+During this section we will cut out a space and drill mounting holes for the station access/service panel. These boxes are either made from polycarbonate or reinforced fiberglass. Exercise respiratory caution when cutting panel holes in the boxes.
+
+**Skip this section if receiving a GHG Center Kit**
+
+**Required Supplies:**
+| Part | Quantity |
+| ---- | -------- |
+| Stn. box outline stencil | 1 |
+| Stn. box hole pattern stencil | 1 |
+
+**Instructions:**
+| Step | Description | Photos |
+| ---- | ----------- | ------ |
+| 1 | 3D print [stn. box cutout jigs](https://github.com/user-attachments/files/22276574/stn_box_cutout_jigs.zip). | |
+| 2 | Clamp station box to work surface. The bottom of the box should face up. |![IMG_8280](https://github.com/user-attachments/assets/42dcdd63-d149-49d3-a115-9a5db62304ac) |
+| 3 | Measure and mark locations 1 5/8" from the flat bottom of the box and 1 11/16" from the left side, near the center. |  |
+| 4 | Line rectangular jig up with marks. 1 11/16" side should line up with the outside of the jig, 1 5/8" with the inside. Trace outline of the jig. | ![IMG_8281](https://github.com/user-attachments/assets/64e81b22-92ca-490a-96ce-0d0ceed66d1f) |
+| 5 | Using a **spring punch**, mark the four corners of the cutout rectangle to help center your drill bit. <br><br> Next, use a **drill with a 5/16" drill bit** to drill out these four corners. These holes will serve as turn-around points for the jig saw | ![IMG_8283](https://github.com/user-attachments/assets/5b531145-14be-4adc-a633-3a3f571fe656) |
+| 6 | Using a **jig saw**, cut along the outline. | |
+| 7 | After removing the cutout, test the fit of the hole pattern stencil. Use the **jig saw** to expand the opening if needed. With the stencil in place, drill the mounting holes using a **drill and a 1/8" drill bit** |  ![IMG_8285](https://github.com/user-attachments/assets/aa993398-d4c3-42a9-a0e9-f9ef9c3f5514) ![IMG_8286](https://github.com/user-attachments/assets/2c34ef38-fc02-4856-a2f2-e09b914f29e7) |
+
+
+### Station Access Panel Assembly
+
+During this section we will assemble and install the station box access/service panel. Prior experience assembling/using Swagelok fittings is beneficial for this section.
+
+**Required Supplies:**
 | Part | Quantity |
 | ---- | -------- |
 | Bulgin USB Connector | 1 |
@@ -40,44 +70,31 @@ During this step we will prepare, configure, and install the station box's botto
 | 4-40 SS Lock Nuts | 12 |
 | #4 SS Washers | 12 |
 
-### Station Panel Cutout
-**These boxes are either made from polycarbonate or reinforced fiberglass. Respiratory care should be taken when cutting panel holes in boxes**
-
-| Step | Description | Photos |
-| ---- | ----------- | ------ |
-| 1 | 3D print [stn. box cutout jigs](https://github.com/user-attachments/files/22276574/stn_box_cutout_jigs.zip). | |
-| 2 | Clamp station box to work surface. The bottom of the box should face up |![IMG_8280](https://github.com/user-attachments/assets/42dcdd63-d149-49d3-a115-9a5db62304ac) |
-| 3 | Measure 1 5/8" from the bottom of the box (flat side) at the center of the enclosure. Mark location. <br><br> Measure 1 11/16th from the left hand side of the box from the approximate center. Mark location. |  |
-| 4 | Line rectangular jig up with marks. 1 11/16" side should line up with the outside of the jig, 1 5/8" with the inside. Trace outline of the jig. | ![IMG_8281](https://github.com/user-attachments/assets/64e81b22-92ca-490a-96ce-0d0ceed66d1f) |
-| 5 | Using a **spring punch**, press holes in at the 4 corners of the cut-out rectangle. These are used to help center the drill bit. <br><br> Using a **drill and 5/16" drill bit**, drill out the 4 corners of the outline. These will be used at turn-around points for the **jig saw**. | ![IMG_8283](https://github.com/user-attachments/assets/5b531145-14be-4adc-a633-3a3f571fe656) |
-| 6 | Using a **jig saw**, cut along the outline. | |
-| 7 | Once removed, try fitting the hole punch outline into the panel cutout. Use the **jig saw** to expand panel if needed. <br><br> Keeping the stencil in place, drill out mounting holes using a **drill and 1/8" drill bit." |  ![IMG_8285](https://github.com/user-attachments/assets/aa993398-d4c3-42a9-a0e9-f9ef9c3f5514) ![IMG_8286](https://github.com/user-attachments/assets/2c34ef38-fc02-4856-a2f2-e09b914f29e7) |
-
-
-### Station Access Panel Assembly
-
+**Instructions:**
 | Step | Description | Step Overview | Photos |
 | ---- | ----------- | ------------- | ------ |
-| 1 | Remove nut from Bulgin USB connector, exposing rubber gasket. Notice keyed notch at top of the connector (and mating notch on station panel) <br><br> Place Bulgin connector in the USB slot of station bottom panel, lining notches up. Rubber gasket should be on the inside of the panel.<br><br> Slip connector cap onto the bulgin connector. Suggest orienting the cap so it flips up. <br><br> Hand screw nut onto connector, locking both the connector and the cap to the station bottom plate. <br><br> Using **channel locks**, further tighten the nut, further sealing the connector. Be careful not to scrap the aluminum bottom panel. | Install Bulgin connectors |![panel_notch](https://github.com/user-attachments/assets/c0b4b887-d7ee-4d17-b6f8-bebd39e8eba9) ![IMG_8083](https://github.com/user-attachments/assets/f44f78cb-dee3-4d67-a499-36c75d9a6f12) |
-| 2 | Repeat actions in step 1, but for Bulgin HDMI connector | 
-| 3 | Remove larger cable gland from package. Be careful, there is a small rubber washer that is included.<br><br>Install small rubber washer onto bottom side of cable gland (there is a small divet where the washer seats).<br><br>Place cable gland in data port. Hand tighten the nut on opposite side of panel. Using a **15/16”** wrench, further tighten washer. Use care not to scrap the station panel.<br><br> **Note: insufficiently tightened cable glands will become loose when install cords** | Install cable glands |
-| 4 | Repeat actions in step 3, installing the smaller cable gland in the aux port |
-| 5 | Repeat actions in step 3, installing the smaller cable gland in the ext port |
-| 6 | Repeat actions in step 3, installing the larger cable gland in the power port |  | ![IMG_8084](https://github.com/user-attachments/assets/7552ac67-6ce7-4dbf-9a5a-866cc893ae6b) |
-| 7 | Remove swagelok nut and washer from bulkhead. Be careful not to loose ferrule and lock washer inside of the nut assembly, set this aside for a later step.<br><br>Place bulkhead in 400ppm port. Hand tighten washer on back side of the panel. Using **7/16” and ½” wrenches**, tighten washer, securing bulkhead to panel. | Attach Swagelok bulkheads to panel | ![IMG_8086](https://github.com/user-attachments/assets/039d3bd1-202b-4508-b39f-7cd3c0c02827) |
-| 8 | Repeat step 7, but for 600ppm port | 
-| 9 | Crimp swagelok nut from bulkhead to SS-2-TA-1-2 tube fitting to NPT fitting using a **table vice, 7/16” wrench**, and swagelok tee.<br><br>Remove blue cover from NPT side of the fitting. Wrap NPT side twice with **teflon tape**.<br><br>Place valve bulkhead in the table vice. Tighten swagelok fitting to valve bulkhead using a **7/16” wrench**.<br><br>Select 1 EV-2M-12 valve. Install and hand tighten valve on top port.<br><br>Install 1 1/16” clippard hose barb on back side of the manifold (placing rubber gasket first). Tighten barb to manifold using **¼” wrench**.<br><br>Using a **7/16” wrench((, attach manifold to 400ppm swagelok bulkhead. *DO NOT OVERTIGHTEN THIS SWAGELOK CONNECTION* | Build valve assemblies |![IMG_8090](https://github.com/user-attachments/assets/07f681be-8727-489d-bcd2-d741c8343251) |
-| 10 | Repeat step 9, but for 600ppm bulkhead | | ![IMG_8092](https://github.com/user-attachments/assets/1dd2c9ac-345f-4425-ad58-3dcf0a908ba9) |
+| 1 | Remove the nut from the Bulgin USB connector to expose the rubber gasket. Note the keyed notch at the top of the connector, which mates with the notch on the station panel. <br><br> Place the Bulgin connector in the USB slot, aligning the notches. The rubber gasket should be on the inside of the panel. <br><br> Slip the connector cap onto the Bulgin connector and hand-tighten the nut to secure both the connector and the cap to the station bottom plate. Use channel locks to further tighten the nut for a proper seal, taking care not to scrape the aluminum panel. | Install Bulgin USB connector |![panel_notch](https://github.com/user-attachments/assets/c0b4b887-d7ee-4d17-b6f8-bebd39e8eba9) ![IMG_8083](https://github.com/user-attachments/assets/f44f78cb-dee3-4d67-a499-36c75d9a6f12) |
+| 2 | Repeat actions in step 1, but for Bulgin HDMI connector | Install Bulgin HDMI connector |
+| 3 | Remove the .2” - .39” cord grip from its package. A small rubber washer is included—be careful not to lose it. Install the small rubber washer on the bottom side of the cord grip (it seats in a small divot). <br><br> Place the cord grip in the data port and hand-tighten the nut on the opposite side of the panel. Using a 15/16” wrench, further tighten the nut, taking care not to scrape the station panel. <br><br>*Note: an insufficiently tightened cord grip will become loose when you install the cords* | Install data cord grip |
+| 4 | Repeat actions in step 3, installing the smaller cable gland in the aux port | Install aux cord grip |
+| 5 | Repeat actions in step 3, installing the smaller cable gland in the ext port | Install ext cord grip |
+| 6 | Repeat actions in step 3, installing the .2” - .39” cord grip in the power port | Install power cord grip | ![IMG_8084](https://github.com/user-attachments/assets/7552ac67-6ce7-4dbf-9a5a-866cc893ae6b) |
+| 7 | "Using a table vise, 7/16” wrench, and Swagelok tee, crimp the Swagelok nut from the bulkhead onto the SS-2-TA-1-2 tube fitting and NPT fitting. <br><br> Remove the blue cover from the NPT side of the fitting and wrap it twice with Teflon tape. <br><br> Place the valve bulkhead in the table vise. Use a 7/16” wrench to tighten the Swagelok fitting to the valve bulkhead. <br><br> Select one EV-2M-12 valve and hand-tighten it onto the top port. <br><br> Install a 1/16” Clippard hose barb with a rubber gasket on the back of the manifold. Use a 1/4” wrench to tighten the barb. <br><br>Use a 7/16” wrench to attach the manifold to the 400ppm Swagelok bulkhead. DO NOT OVERTIGHTEN THIS CONNECTION." | Attach 400 ppm Swagelok bulkhead to panel | ![IMG_8086](https://github.com/user-attachments/assets/039d3bd1-202b-4508-b39f-7cd3c0c02827) |
+| 8 | Repeat step 7, but for 600ppm port | Attach 400 ppm Swagelok bulkhead to panel |
+| 9 | Crimp swagelok nut from bulkhead to SS-2-TA-1-2 tube fitting to NPT fitting using a **table vice, 7/16” wrench**, and Swagelok tee.<br><br>Remove blue cover from NPT side of the fitting. Wrap NPT side twice with **teflon tape**.<br><br>Place valve bulkhead in the table vice. Tighten Swagelok fitting to valve bulkhead using a **7/16” wrench**.<br><br>Select 1 EV-2M-12 valve. Install and hand tighten valve on top port.<br><br>Install 1 1/16” clippard hose barb on back side of the manifold (placing rubber gasket first). Tighten barb to manifold using **¼” wrench**.<br><br>Using a **7/16” wrench((, attach manifold to 400ppm swagelok bulkhead. *DO NOT OVERTIGHTEN THIS SWAGELOK CONNECTION* | Assemble/mount 400 ppm valve assembly |![IMG_8090](https://github.com/user-attachments/assets/07f681be-8727-489d-bcd2-d741c8343251) |
+| 10 | Repeat step 9, but for 600 ppm bulkhead | Assemble/mount 600 ppm valve assembly<br><br> **Note: It is recommended that the user performs leak check using techniques best determined by users equipment, etc. This can be easily done when the system is operational. | ![IMG_8092](https://github.com/user-attachments/assets/1dd2c9ac-345f-4425-ad58-3dcf0a908ba9) |
 | 11 | Place gasket on underside of the panel. Line up with holes.<br><br>Take 2 SS 4-40 ½” screws, place them in upper 2 corners. These are used to help hold the panel and gasket in place. Install the panel.<br><br>Install washer, then lock nut on 2 screws. Using a **phillips head screwdriver and ¼” wrench**, tighten screws to hold panel in place. *DO NOT TIGHTEN SCREWS FULLY YET.* | Prep. panel for mounting | ![IMG_8181](https://github.com/user-attachments/assets/bfc15be6-c3d7-4475-a8b5-fd0ff2a183c8) ![IMG_8184](https://github.com/user-attachments/assets/fb49983a-11cf-4374-bde1-4373099e6d8a) |
-| 12 | Repeat process for remaining screws. You will need to move the gasket around slightly to get screws through the holes (which is why you don’t want the panel too tight at this point). *AT THIS POINT ONLY HAND TIGHTEN THEM.*<br><br>Once all are installed, repeat process from step 11. Fully tighten all screws at this point. Gasket will slightly compress when tight enough.<br><br> *NOTE: SCREWS MAY STRIP WHILE INSTALLING THEM. USE A GOOD SCREWDRIVER* <br><br>*ADDITIONALLY - IT IS VERY EASY TO STRIP THE LOCK NUTS. IF IT DOESN’T FEEL RIGHT, STOP, OTHERWISE YOU WILL NEED TO CUT THEM WITH A HACKSAW* | | ![IMG_8185](https://github.com/user-attachments/assets/aba11719-540c-4d0f-9f3e-fed0a7a6c85f) |
+| 12 | Repeat the process for the remaining screws. You may need to slightly adjust the gasket to get the screws through the holes, so avoid over-tightening the panel at this point. Hand-tighten all remaining screws. <br><br> Once all screws are in place, fully tighten them with a **phillips head screwdriver**. The gasket will slightly compress when they are tight enough. <br><br> Note: Screws and lock nuts can strip easily. Use a high-quality screwdriver and stop immediately if it doesn’t feel right, or you may need to use a hacksaw to remove them | Fully secure panel to stn box| ![IMG_8185](https://github.com/user-attachments/assets/aba11719-540c-4d0f-9f3e-fed0a7a6c85f) |
 
 ***
 
-
 ## Electronics Panel Assembly
 
-During this step, we will install supporting electronics onto the station box acrylic plates and connect supporting hardware.
+### Prepare Station Electronics Panel 
 
+During this section, we will attach electronics mounting hardware and to the PVC or acrylic mounting plate. ** If provided with a GHG Center kit, the panels will be pre-drilled with the proper dimensions. Additionally holes will be drilled for the needle valve assembly**
+
+**Required Supplies:**
 | Part | Quantity | 
 | ---- | -------- |
 | Board snap in connectors | 12 |
@@ -89,38 +106,49 @@ During this step, we will install supporting electronics onto the station box ac
 | #6-32 1/2" SS screws | 2 |
 | #6-32 3/4" SS screws | 2 |
 | #6 SS sealing washer | 2 |
+| HDMI Cable | 1 |
+| Right-angle USB Cable | 1 |
+| 1/16" hose barb connectors | 3 |
+
+
+**Instructions:**
+| Step | Description | Step Overview | Photos |
+| ---- | ----------- | ------------- | ------ |
+| 1 | Using a **table vise**, mount station panel vertically | Prep. panel for mounting hardware | |
+| 2 | Using a **pair of channel locks and a Philips head screwdriver**, install the board snap-in connectors. Leave them slightly loose so they can be adjusted to fit the boards and components. Leave the bottom two holes (identified on the panel) empty. | Attach board snap-in connectors to panel | ![IMG_8189](https://github.com/user-attachments/assets/bf6e3eba-913b-4f06-bb4c-c845cadec201)|
+| 3 | Install a 4-40 screw in the lower power supply panel hole. The screw head should face outward, with the nut and washer on the rear of the panel. Hand-tighten the screw. <br><br> Using a **Philips head screwdriver and a 1/4” wrench**, screw the nut onto the screw, but DO NOT TIGHTEN IT ALL THE WAY. <br><br> Slide the power supply’s notch hole onto the screw and align it with the upper hole. Repeat the process for the upper screw | Attach power supply to panel |
+| 4 | Pop all boards and components in to verify holes/spacers line up. If there are issues, I recommend drilling the holes out to a wider diameter. | Verify hole spacing works for PCBs | ![IMG_8190](https://github.com/user-attachments/assets/4f814d77-f365-4a14-a652-dc4fbca71ef3) |
+| 5 | Remove all components. Use a **pair of pliers* to compress the tabs. Be careful not to snap board edges, etc. when removing components. | Remove PCBs for a later step |
+| 6 | Using 6-32 1/2” SS screws and a **Philips head screwdriver((, attach the valve to the aluminum board plate. <br><br> Next, use a **1/4” wrench** to install the Clippard 1/16” hose barbs with rubber gaskets onto the valve's "OUT," "IN," and top ports. Be careful not to overtighten them | Mount 3-way valve | ![IMG_8191](https://github.com/user-attachments/assets/eaeb1ed4-c697-4e87-8957-5da4c45707b3) |
+| 7 | Install USB and HDMI cables. They are long, coil the extra beneath where the electronics panel will go. Use zip ties to tighten the coil. Tape cable ends to wall of box so accessible when further assembling station.<br><br> If your station uses ethernet, add and coil the ethernet cable here too. | Prep cables | ![IMG_8198](https://github.com/user-attachments/assets/a4eefff8-527f-4574-a42b-26852275d7b3) |
+| 8 | Place panel inside of station. Use 10-32 ½” screws and a **phillips head screwdriver** to secure the panel in place | Mount panel in stn. box | ![IMG_8199](https://github.com/user-attachments/assets/7474c483-5738-4535-a152-d08a700d726a) |
+| 9 | Remove the Swagelok ferrule/nut set and the nut from the needle valve. Install the needle valve into the aluminum L-bracket and tighten it using a 9/16” wrench. Note that needle valves are directional; ensure the arrow points toward the front of the box during installation. <br><br> Place #6 sealing washers on the 6-32 3/4” screws. Using a 5/16” wrench and a Philips head screwdriver, install the first screw to mount the L-bracket assembly to the box, but do not tighten it all the way. Repeat for the second screw. Once both screws are in place, fully tighten them. The sealing washer will compress, indicating a watertight seal has been formed | Assemble and install needle valve assembly | ![IMG_8224](https://github.com/user-attachments/assets/f622d383-28fe-4797-b172-bc4feb4c09c8) |
+
+### Install Electronics Components 
+
+During this step we will prepare the PCBs and mount them on the acrylic panels.
+
+**Required Supplies:**
+| Part | Quantity | 
+| ---- | -------- |
 | M2.5 9mm screw | 4 |
 | M2.5 16mm standoff | 4 |
 | M2.5 SS nut | 4 |
+| 90 degree HDMI adapter | 1 |
 
-#### Prepare Station Electronics Panel 
-Next, we will prepare the acrylic (or PVC depending on the box) plate for installing station electronic components
+**Instructions:**
 | Step | Description | Step Overview | Photos |
 | ---- | ----------- | ------------- | ------ |
-| 1 | Using a **table vise**, mount station panel vertically | Installing board snap in connectors | |
-| 2 | Using a **pair of channel locks and a phillips head screwdriver**, install board snap ins. Leave slightly loose to move around to better fit boards/components. Leave bottom 2 holes (identified on panel) empty. | | ![IMG_8189](https://github.com/user-attachments/assets/bf6e3eba-913b-4f06-bb4c-c845cadec201)|
-| 3 | Install 4-40 screw on lower power supply panel hole. Face phillips head out, nut and washer on rear side of the panel.<br><br>Using a **phillips head screwdriver and a ¼” wrench**, screw nut onto screw. **DO NOT TIGHTEN ALL THE WAY**<br><br>Grab the power supply, slide notch hole onto screw and line up with upper hole. Repeat process above installing upper screw | | |
-| 4 | Pop all boards and components in to verify holes/spacers line up. If there are issues, I recommend drilling the holes out to a wider diameter. | | ![IMG_8190](https://github.com/user-attachments/assets/4f814d77-f365-4a14-a652-dc4fbca71ef3) |
-| 5 | Remove all components. Use a *pair of pliers* to compress the tabs. Be careful not to snap board edges, etc. when removing components. | |
-| 6 | Install 6-32 ¾” standoffs onto EV-3-12 solenoid valve. Use a **¼” wrench** to tighten remainder of the way.<br><br>Order does matter. “OUT” should face towards the top of the box.<br><br>Using 6-32 ½” SS screws and a **phillips head screwdriver**, attach valve to aluminum board plate.<br><br>Using the **¼” wrench**, install Clippard 1/16” hose barbs with rubber gaskets to the valve (out/in/top ports). Be careful not to over tighten. | Mount 3-way valve | ![IMG_8191](https://github.com/user-attachments/assets/eaeb1ed4-c697-4e87-8957-5da4c45707b3) |
-| 7 | Install USB and HDMI cables. They are long, coil the extra beneath where the electronics panel will go. Use zip ties to tighten the coil. Tape cable ends to wall of box so accessible when further assembling station.<br><br> If your station uses ethernet, add and coil the ethernet cable here too | Prep cables | ![IMG_8198](https://github.com/user-attachments/assets/a4eefff8-527f-4574-a42b-26852275d7b3) |
-| 8 | Place panel inside of station. Use 10-32 ½” screws and a **phillips head screwdriver** to secure the panel in place | Mount panel in place | ![IMG_8199](https://github.com/user-attachments/assets/7474c483-5738-4535-a152-d08a700d726a) |
-| 9 | Remove swagelok ferrule/nut set and nut from the needle valve. Install needle valve into aluminum L bracket, and tighten using a **9/16” wrench**. NEEDLE VALVES ARE DIRECTIONAL, MAKE SURE ARROW POINTS TO THE FRONT ON THE BOX WHEN INSTALLING.<br><br>Install #6 sealing washers on the 6-32 ¾” screws.<br><br>Using a **5/16” wrench and a phillips head screwdriver**, install the first screw, mounting the L-bracket assembly to the box. Do not tighten all the way.<br><br>Repeat process for other screw.<br><br>Once both are installed, fully tighten each. Sealing washer will compress, indicating a water tight seal has been formed | Assemble and install needle valve assembly | ![IMG_8224](https://github.com/user-attachments/assets/f622d383-28fe-4797-b172-bc4feb4c09c8) |
-
-#### Install Electronics Components 
-
-| Step | Description | Step Overview | Photos |
-| ---- | ----------- | ------------- | ------ |
-| 1 | Line fan up with opening on motherboard. Silver fan sticker should be pointing down. Place silver fan guard on top of the motherboard.<br><br>Grab 2 4-40 ½” screws and 2 4-40 lock nuts. Using a **phillips head screw driver** and a **¼” wrench**, install fan assembly.<br><br>Fan wires attach to screw terminal on left-hand side. Line wires up and cut extra slack. Strip wires using a **wire stripper**.<br><br>Using a **fine flathead screwdriver**, install the wires into the 0x2F screw terminal.<br><br><br><br>Yellow -> tach<br>Blue -> pwm<br>Red -> +12V<br>Black -> GND<br> | Install RPi Cooling Fan | ![IMG_8209](https://github.com/user-attachments/assets/f362bd5a-6af4-4fa4-bafb-f7b1fe94338f) ![IMG_8210](https://github.com/user-attachments/assets/4e247ba7-eb26-4ee6-a56a-53c476f01f2c) |
-| 2 | Locate RPI slot on motherboard. Using M2.5 9mm screws with a **phillips head screwdriver and a pair of pliers,** install RPi board holders into placed. Screws should be accessible from the top.<br><br>Install RPi into place.<br><br>Place 4 M2.5 nuts on threaded side of standoff. Use a **pair of pliers** to secure RPi to motherboard. | Install RPi Mounts | ![IMG_8213](https://github.com/user-attachments/assets/cf57fb91-1da3-45b7-a59e-04320f690bec) |
+| 1 | Align the fan with the opening on the motherboard, ensuring the silver fan sticker points down. <br><br> Place the silver fan guard on top of the motherboard. <br><br> Grab two 4-40 1/2” screws and two 4-40 lock nuts. Using a Philips head screwdriver and a 1/4” wrench, install the fan assembly.<br><br>The fan wires attach to the screw terminal on the left side. Cut any extra slack and strip the wires with a wire stripper.<br><br>Using a fine flathead screwdriver, install the wires into the 0x2F screw terminal, following the color code: <br><br><br><br>Yellow -> tach<br>Blue -> pwm<br>Red -> +12V<br>Black -> GND<br> | Install RPi Cooling Fan | ![IMG_8209](https://github.com/user-attachments/assets/f362bd5a-6af4-4fa4-bafb-f7b1fe94338f) ![IMG_8210](https://github.com/user-attachments/assets/4e247ba7-eb26-4ee6-a56a-53c476f01f2c) |
+| 2 | Locate the Raspberry Pi slot on the motherboard. Using M2.5 9mm screws, a **Philips head screwdriver, and a pair of pliers**, install the Raspberry Pi board holders. The screw heads should be accessible from the top. <br><br>Install the Raspberry Pi into place. Place four M2.5 nuts on the threaded side of the standoffs. Use a pair of pliers to secure the Raspberry Pi to the motherboard | Install RPi Mounts | ![IMG_8213](https://github.com/user-attachments/assets/cf57fb91-1da3-45b7-a59e-04320f690bec) |
 | 3 | Coil excess fan wires and secure them to RPi standoff using a zip tie. | Tidy fan wires | |
 | 4 | Connect HDMI and USB (and ethernet if equipped) to the RPi.<br><br>Install motherboard into place. | Connect Panel Peripherals | ![IMG_8214](https://github.com/user-attachments/assets/5b7aeffc-0361-4111-9824-777c5b58d7ae) |
 | 5 | Connect fans to 0x2E screw terminals.<br><br>Fan 1 - upper fan (exhaust)<br>Fan 2 - lower fan (intake)<br><br>Don’t worry about tidying the cables yet, that will happen at a later step. | Connect fans to motherboard | |
-| 6 | *IF 2-ENDED BARREL JACK CABLE IS ORDER, CUT IN HALF. IF RECEIVED A KIT, SKIP THE CRIMPING STEP* <br><br>Take barrel jack pigtail and strip the 2 ends of the wire. Using a crimper, crimp a 22-18 awg (red) spade connector to each end.<br><br>Plug barrel jack connector into motherboard.<br><br>Install wire with white line to +V screw terminal on power supply.<br><br>Install fully black wire to -V screw terminal on power supply. | Install 12V barrel jack connector | ![IMG_8215](https://github.com/user-attachments/assets/ae7b95a8-03be-40e8-9012-e880a6a94912) |
-| 7 | Install sensor daughterboard into place.<br><br> Install ribbon cable. Note there is a red line for position, be sure to orient like in the photo.**If uncertain check pin connections with a multimeter first before plugging into the station** | Connect mother and sensor daugtherboard | ![IMG_8217](https://github.com/user-attachments/assets/d986b828-66dc-4959-8b78-541c8fadd741) |
-| 8 | Run wires from switcher valve (V3) and cut excess using **wire clippers**. Strip wires using a **wire stripper**. Wires attach to the upper right hand corner.<br><br>Install 1 wire to the +12V screw terminal (Valve Power) using a **fine screwdriver**. I recommend using the bottom one (to line up with orientation for the signal line on the second screw terminal). POLARITY OF THE WIRES DOES NOT MATTER.<br><br>Repeat this process installing the wire into the V3 screw terminal slot (Valve Signal).<br><br>Don’t worry about tidying wires, this will be done once the plumbing is installed.<br><br> | Connect V3 to sensor daughterboard | ![IMG_8220](https://github.com/user-attachments/assets/ae9ebb10-94f0-4697-810c-513ce49b3f04) |
-| 9 | Identify valve connected to 400ppm port. Repeat steps from 7, but connect to V1 terminal.<br><br>Identify valve connected to 600ppm port. Repeat steps from 7, but connect to V2 terminal.<br><br>Don’t worry about tidying wires, this will be done once the plumbing is installed | Connect V1 and V2 to sensor daughterboard | |
-| 10 | Install 120V cable through cable POWER cable gland connector.<br><br>Using a **wire crimper**, crimp 16-14AWG (BLUE) spade connectors to the power wire. You may need to trim excess copper wires using a pair of **wire clippers**.<br><br>Using a **phillips head screwdriver**, install spade connectors to power supply.<br><br> Green -> GND symbol<br>Black -> L<br>White -> N<br><br>Push power cord slightly through cable gland. Tighten to hold cord in place (not too much, just enough so cord can’t be pulled out) | Install 120V power | ![IMG_8222](https://github.com/user-attachments/assets/d12bc55a-421c-429f-8413-8040d9c01762) |
+| 6 | If a two-ended barrel jack cable was ordered, cut it in half. If you received a kit, you can skip the crimping step. <br><br> Take the barrel jack pigtail and strip both ends of the wire. Using a crimper, crimp a 22-18 AWG (red) spade connector to each end. <br><br>Plug the barrel jack connector into the motherboard. Install the wire with the white line into the +V screw terminal on the power supply. Install the all-black wire into the -V screw terminal. | Install the 12V barrel jack connector | ![IMG_8215](https://github.com/user-attachments/assets/ae7b95a8-03be-40e8-9012-e880a6a94912) |
+| 7 | Install the ribbon cable. Note that a red line indicates proper orientation; be sure to orient it as shown in the photo. **If you are unsure, check the pin connections with a multimeter before plugging it into the station** | Connect mother and sensor daugtherboard | ![IMG_8217](https://github.com/user-attachments/assets/d986b828-66dc-4959-8b78-541c8fadd741) |
+| 8 | Run the wires from the switcher valve (V3) and cut any excess with wire clippers. Strip the wires using a wire stripper. <br><br> The wires attach to the upper right-hand corner. Using a fine screwdriver, install one wire into the +12V screw terminal (Valve Power). I recommend using the bottom terminal to align with the signal line on the second screw terminal. *Polarity does not matter for these wires*. <br><br> Repeat this process, installing the second wire into the V3 screw terminal slot (Valve Signal). <br><br> Don't worry about tidying the wires yet; this will be done after the plumbing is installed. | Connect V3 to sensor daughterboard | ![IMG_8220](https://github.com/user-attachments/assets/ae9ebb10-94f0-4697-810c-513ce49b3f04) |
+| 9 | Identify valve connected to 400 ppm port. Repeat steps from 7, but connect to V1 terminal.<br><br>Identify valve connected to 600ppm port. Repeat steps from 7, but connect to V2 terminal.<br><br>Don’t worry about tidying wires, this will be done once the plumbing is installed | Connect V1 and V2 to sensor daughterboard | |
+| 10 | Install the 120V cable through the POWER cable gland connector. Using a wire crimper, crimp 16-14 AWG (BLUE) spade connectors to the power wires. You may need to trim excess copper with wire clippers. <br><br> Using a **Philips head screwdriver**, install the spade connectors onto the power supply: Green -> GND symbol, Black -> L, White -> N. Push the power cord slightly through the cable gland and tighten it just enough so the cord cannot be easily pulled out. | Install 120V power | ![IMG_8222](https://github.com/user-attachments/assets/d12bc55a-421c-429f-8413-8040d9c01762) |
 | 11 | Install all sensors/breakout boards (except for the K96s which will be installed during the plumbing assembly section. | Populate mother and daughterboard | |
 
 
@@ -128,23 +156,23 @@ Next, we will prepare the acrylic (or PVC depending on the box) plate for instal
 
 ## Plumbing Assembly
 
-During this step we will install the necessary tubing/Swagelok components for the real-time calibration system to operate. Additionally, this when the K96s will be installed.
+During this section we will install the necessary tubing/Swagelok components for the real-time calibration system to operate. Additionally, this when the K96s will be installed.
 
 | Step | Description | Step Overview |
 | ---- | ----------- | ------------- |
-| 1 | Locate ⅛” Swagelok Tee. Remove Swagelok Nut and Ferrule sets.<br><br> Assemble port connector using Nuts/Ferrules from Tee. Use a **table vice and a 7/16” wrench**.<br><br>Once assembled, install port connector to Tee (view photo). | Prepare Swagelok Port Connectors |
-| 2 | Cut 2 lengths of red tubing, approx. 8” long.<br><br> Install swagelok Nuts and Ferrules to one side of each line.<br><br>Connect lines to Tee using **a 7/16” wrench**.<br><br>Connect lines to 400 and 600 ppm valves. Order does not matter. | Assemble 400/600ppm Valve Manifold Lines |
-| 3 | Cut 1 length of red tubing, approx. 6” length.<br><br>Install swagelok Nuts and Ferrules to one side of the line using a **table vice and a 7/16” wrench**.<br><br>Attach other side of line to the “OUT” port on the valve. | Assemble Feeder Line to Switcher Valve |
-| 4 | Pull K96s from their bags.<br><br>Pull 2 sets of hose barbs and rubber gaskets. Install them onto caps of 2 sensors (end user is responsible for sensor selection based on sensors that have been profiled, perform the best, etc.). Use a **¼” wrench** to tighten hose barbs on 2 of the 3 sensors. Tighten but do not overtighten, gaskets have a tendency to degrade over time if too tight.<br><br>Attach lines to valve. Note that the top port should connect to K96-1, side port to K96-2.<br><br>Connect lines to the sensors, carefully seat all sensors into the board. | Attach lines to K96-1 and K96-2 |
+| 1 | Locate the 1/8” Swagelok Tee. Remove the Swagelok nut and ferrule sets. Assemble the port connector using the nuts and ferrules from the Tee, using a table vise and a 7/16” wrench. <br><br> Once assembled, install the port connector onto the Tee. | Prepare Swagelok Port Connectors |
+| 2 | Cut 2 lengths of red tubing, approx. 8” long.<br><br> Install Swagelok Nuts and Ferrules to one side of each line.<br><br>Connect lines to Tee using **a 7/16” wrench**.<br><br>Connect lines to 400 and 600 ppm valves. Order does not matter. | Assemble 400/600ppm Valve Manifold Lines |
+| 3 | Cut 1 length of red tubing, approx. 6” length.<br><br>Install Swagelok Nuts and Ferrules to one side of the line using a **table vice and a 7/16” wrench**.<br><br>Attach other side of line to the “OUT” port on the valve. | Assemble Feeder Line to Switcher Valve |
+| 4 | Pull K96s from their bags.<br><br>Pull 2 sets of hose barbs and rubber gaskets. Install them onto caps of 2 sensors (end user is responsible for sensor selection based on sensors that have been profiled, perform the best, etc.). Use a **¼” wrench** to tighten hose barbs on 2 of the 3 sensors. Tighten but do not overtighten, gaskets have a tendency to degrade over time if too tight.<br><br>Attach lines to valve. Note that the top port should connect to K96-1, side port to K96-2.<br><br>Connect lines to the sensors, carefully seat all sensors into the board. | Connect the lines to K96-1 and K96-2 |
 
 
 ***
 
 ## Final Assembly
 
-During this stage we will organize wires and gas lines from the system, as well as install the stn. box mounting plates so the box may be easily mounted.
+During this section we will organize wires and gas lines from the system, as well as install the stn. box mounting plates so the box may be easily mounted.
 
-**Supplies**
+**Required Supplies:**
 | Part | Quantity |
 | ---- | -------- |
 | Zip Ties | >10 |
@@ -152,13 +180,13 @@ During this stage we will organize wires and gas lines from the system, as well 
 
 | Step | Description | Step Overview | Photos |
 | ---- | ----------- | ------------- | ------ |
-| 1 | Zip tie lines from valve manifold together. Run the wires from the 400/600ppm valves together with them as well.<br><br>BE CAREFUL NOT TO OVERTIGHTEN THESE LINES, THEY WILL CONSTRICT AND REDUCE FLOW. | Tidy gas lines - valve manifold | ![IMG_8229](https://github.com/user-attachments/assets/58addbcf-f9b8-4772-a6c7-e494df1336a7) |
+| 1 | Use zip ties to bundle the lines from the valve manifold and the wires from the 400/600ppm valves. *Be careful not to overtighten them, as this can constrict the lines and reduce gas flow.* | Tidy gas lines - valve manifold | ![IMG_8229](https://github.com/user-attachments/assets/58addbcf-f9b8-4772-a6c7-e494df1336a7) |
 | 2 | Zip tie lines from switcher valve together | Tidy gas lines - switcher valve -> sensor | ![IMG_8230](https://github.com/user-attachments/assets/46ab642e-590a-49ed-82d4-2c62975817dc) |
 | 3 | Zip tie remaining wires to the plumbing assembly | Tidy valve wires - 400ppm/600ppm valves | ![IMG_8233](https://github.com/user-attachments/assets/3084fefc-c6db-4cd2-9e9c-71679ec21090) |
 | 4 | Coil excess wire from valve, zip tie to other wires. If the wire is very long, recommend trimming wire further and reseating into the screw terminal.<br><br>Bundle the remainder of wires together with zip ties. The goal is to make it tidy. | Tidy valve wires, switcher valve| |
 | 5 | Cut mating extender wires off fan connector assembly (where it plugs into the board, the piece that’s disconnected). If uncertain skip this step.<br><br>Coil the spare fan wires together, zip tie them. | Tidy fan wires | ![IMG_8237](https://github.com/user-attachments/assets/be014e36-af37-45d1-ac5e-0c6dacf8ccbe) |
 | 6 | Close the box.<br><br> Using 10-32 ½” screws, install the SS mounting panels to the back of the station. | Install stn. box mounting plate | ![IMG_8238](https://github.com/user-attachments/assets/92117ec2-c4e2-47ad-821f-686426a7c7fb) |
-| 7 | Congraduations, you have fully assembled the station box! | Final Step! | ![IMG_8239](https://github.com/user-attachments/assets/be9ed244-0c66-428e-b55f-9ad7e746a0ac) |
+| 7 | Congratulations! You have now fully assembled the station box. | Final Step! | ![IMG_8239](https://github.com/user-attachments/assets/be9ed244-0c66-428e-b55f-9ad7e746a0ac) |
 
 
 
