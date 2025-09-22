@@ -3,7 +3,7 @@ Below is a list of both custom and COTS (commercial off-the-shelf) supplies need
 
 ## Master Components List
 
-A complete spreadsheet with 2025 pricing for the system can be downloaded [here](https://github.com/user-attachments/files/22432642/G4.Station.Parts.List.xlsx.zip). The components spreadsheet is broken down based on where the component lives in the system, and how it might be used. If building your own system, please consider the use case (i.e. desired accuracy, need for real-time calibrations, etc.) before ordering components.
+A complete spreadsheet with 2025 pricing for the system can be downloaded [here](https://github.com/user-attachments/files/22432642/G4.Station.Parts.List.xlsx.zip). The components spreadsheet is broken down based on component location in the system and how it might be used. If building your own system, please consider the use case (i.e. desired accuracy, need for real-time calibrations, etc.) before ordering components.
 
 ## Electronics Components
 Below are the electronic KiCad files used to manufacture electronics for the boards. These boards contain surface mount electronics and can be manufactured by a board house with pick-and-place capabilities (we previously used FlashPCB).
@@ -22,7 +22,7 @@ A variety of custom 3D-printed jigs are used to streamline the system manufactur
 | [Valve Manifold Jig](https://github.com/user-attachments/files/22257755/valve_manifold_jig.zip) | _If not ordering valve manifolds_, these can be used to generate hole patterns/lengths for the valve manifold |
 | [Cal. Box Cutout Jigs](https://github.com/user-attachments/files/22257964/cal_box_cutOut_jigs.zip) | These 2 jigs are used to draw the outline for which to cut for the access pattern, and to make the necessary hole pattern to mount the bottom panel to. |
 | [Stn. Box Cutout Jigs](https://github.com/user-attachments/files/22276574/stn_box_cutout_jigs.zip) | Similar to the cal. box cutouts, these 2 jigs are used to draw the outline for which to cut for the access pattern, and to make the necessary hole pattern to mount the bottom panel to. |
-| [Needle Valve Stencil](https://github.com/user-attachments/files/22258015/needle_valve_stencil.zip) | This can be used to generate the hole pattern/shape for the needle valve.**NOTE THAT THE SIZES FOR DRILL BITS RECOMMENDED |
+| [Needle Valve Stencil](https://github.com/user-attachments/files/22258015/needle_valve_stencil.zip) | This can be used to generate the hole pattern/shape for the needle valve.<br><br> Needle valve bracket mounting holes should be drilled with 5/32" bits, while the needle valve mounting hole with 29/64" bit. |
 
 ## Custom Components
 Given the unique needs of these stations, a variety of custom components are used through the manufacturing process. Appropriate files are included, with manufacturing notes, so that these systems can be recreated.
@@ -31,17 +31,17 @@ Given the unique needs of these stations, a variety of custom components are use
 | Component | Quantity | Manufacturing Note |
 | --------- | -------- | ------------------ |
 | [Valve Manifold](https://github.com/user-attachments/files/22257398/valve_manifold.zip) | 2 | We machined these custom from 6061 aluminum stock. These may also be manufactured by a service bureau. |
-| [Anodized Aluminum Stn. Box Bottom Panel](https://github.com/user-attachments/files/22257491/station_bottom_panel.zip) | 1 | These were ordered from FrontPanelExpress, 2mm thickness |
-| [Elastomer Stn. Box Bottom Panel Gasket](https://github.com/user-attachments/files/22257544/station_panel_gasket.zip) | 1 | These were ordered from Xometry.com, manufactured using 0.0625in Neoprene Smooth Black, Hardness: 30A |
-| [Switcher Valve Mount](https://github.com/user-attachments/files/22257589/switcher_valve_mount.zip) | 1 | These were ordered from Xometry, using .063" 6061 aluminum |
-| [3D Printed Calibration Cap](https://github.com/user-attachments/files/22432692/calibration_cap.zip) | 3 | I recommend printing these with PLA or PETG with a 0.2mm layer height or smaller |
+| [Anodized Aluminum Stn. Box Bottom Panel](https://github.com/user-attachments/files/22257491/station_bottom_panel.zip) | 1 | These were ordered from [FrontPanelExpress](https://www.frontpanelexpress.com/), 2mm thickness. |
+| [Elastomer Stn. Box Bottom Panel Gasket](https://github.com/user-attachments/files/22257544/station_panel_gasket.zip) | 1 | These were ordered from [Xometry](https://www.xometry.com/), manufactured using 0.0625in Neoprene Smooth Black, Hardness: 30A. |
+| [Switcher Valve Mount](https://github.com/user-attachments/files/22257589/switcher_valve_mount.zip) | 1 | These were ordered from Xometry, using .063" 6061 aluminum. |
+| [3D Printed Calibration Cap](https://github.com/user-attachments/files/22432692/calibration_cap.zip) | 3 | I recommend printing these with PLA or PETG with a 0.2mm layer height or smaller. |
 | [Cord Grip Covers](https://github.com/user-attachments/files/22276630/cord_grip_covers.zip) | TBD | These can be used to plug up unused cord grip covers. I recommend printing them with PETG, ABS, or ASA as they handle the elements better than PETG. |
-| [Stn. Box Mounting Plate](https://github.com/user-attachments/files/22276733/stn_box_mounting_plate.zip) | 2 | These were ordered from Xometry.com, manufactured using 1/8" 304 stainless steel |
+| [Stn. Box Mounting Plate](https://github.com/user-attachments/files/22276733/stn_box_mounting_plate.zip) | 2 | These were ordered from Xometry.com, manufactured using 1/8" 304 stainless steel. |
 
 ### Calibration Box Components
 | Component | Quantity | Manufacturing Note |
 | --------- | -------- | ------------------ |
-| [Anodized Aluminum Cal. Box Panel](https://github.com/user-attachments/files/22276893/cal_box_panel.fpd.zip) | 1 | These were ordered from FrontPanelExpress, 2mm thickness |
-| [Elastomer Cal. Box Bottom Panel Gasket](https://github.com/user-attachments/files/22276839/cal_box_elastomer_gasket.zip) | 1 | These were ordered from Xometry.com, manufactured using 0.0625in Neoprene Smooth Black, Hardness: 30A |
+| [Anodized Aluminum Cal. Box Panel](https://github.com/user-attachments/files/22276893/cal_box_panel.fpd.zip) | 1 | These were ordered from FrontPanelExpress, 2mm thickness. |
+| [Elastomer Cal. Box Bottom Panel Gasket](https://github.com/user-attachments/files/22276839/cal_box_elastomer_gasket.zip) | 1 | These were ordered from Xometry.com, manufactured using 0.0625in Neoprene Smooth Black, Hardness: 30A. |
 | [Cal. Box Panel Shroud ](https://github.com/user-attachments/files/22432710/cal_box_shroud.zip) | 1 | I recommend printing these in PETG or ASA. |
 | [Cord Grip Covers](https://github.com/user-attachments/files/22276630/cord_grip_covers.zip) | TBD | These can be used to plug up unused cord grip covers. I recommend printing them with PETG, ABS, or ASA as they handle the elements better than PETG. |
