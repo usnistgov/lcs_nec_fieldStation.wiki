@@ -11,12 +11,24 @@ Scripts for each sensor live in a respective directory title after the sensor na
 | Step | Description | Command | 
 | ---- | ----------- | ------- |
 | 1 | Install necessary packages | ```apt install mosquitto mosquitto-clients sysstat redis python3-pil python3-pip git screen i2c-tools jq screen``` |
-| 2 | Create system environment variables (used for sensor location, id, etc.) | 1. Download environment variables. 2. Run ```nano /etc/environment``` and fill in appropriate variables |
+| 2 | Create system environment variable file (used for sensor location, id, etc.) | 1. Download [environment variables](https://github.com/user-attachments/files/22469054/environment_variables.txt) file. 2. Run ```nano /etc/environment``` and fill in appropriate variables |
 | 3 | Install initial python packages | ```pip3 install setuptools adafruit-python-shell redis numpy dotenv``` |
 | 4 | Install Adafruit Blinka | ```wget https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/master/raspi-blinka.py```<br> ```python3 raspi-blinka.py ```|
 | 5 | Install Adafruit Sensor Python Packages | ```pip3 install adafruit-circuitpython-bme280 adafruit-circuitpython-TMP117 adafruit-circuitpython-ssd1306 adafruit-circuitpython-emc2101 adafruit-circuitpython-ads1x15 smbus2```
-| 6 | Configure cronjobs | 1. Download cronjobs file. 2. Run ```crontab -e``` and enter file in. |
+| 6 | Configure cronjobs | 1. Download [cronjobs](https://github.com/user-attachments/files/22469015/cronjobs.txt) file. 2. Run ```crontab -e``` and enter file in. |
 
 ### Environment Variable Help
 
-## Reading sensors
+| Environment Variable | Description |
+| -------------------- | ----------- |
+| stn_name | Station serial #, used to identify systems as they rotate throughout the network |
+| stn_owner | Organization operating the station | 
+| stn_loc | Physical deployment location of the stations |
+| x_sname | Redis stream name used for sensor querying |
+| x_id | Individual sensor serial number, used for real-time calibration processes |
+| x_loc | Sensor location in system |
+| x_addr | Sensor i2c address (when applicable) |
+| tank_conc | Measure tank concentration, used for calibration metadata |
+| tank_num_x | Tank serial number, used for calibration metadata |
+| active_sensor_cal | K96 used for onboard calibrations, used to control solenoid valve |
+| cal_time | System calibration time (in seconds) |
