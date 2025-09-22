@@ -1,6 +1,6 @@
-The NIST Low-Cost Air Quality Monitor is a scalable, modular system designed to measure a variety of atmospheric parameters and gases. This work was conducted by the NIST Greenhouse Gas Measurements program from 2019-2025. While NIST is no longer supporting this work, instructions for manufacturing and operating these boxes are made public so others may continue utilizing and innovating this solution.
+The NIST Low-Cost Air Quality Monitor is a scalable, modular system designed to measure a variety of atmospheric parameters and gases. This work was conducted by the NIST Greenhouse Gas Measurements program from 2019-2025. While NIST no longer supports this work, instructions for manufacturing and operating these boxes are made public so others may continue utilizing and innovating this solution.
 
-Prior to the program ending, stations were deployed in 4 locations across the Washington, DC area, with plans to deploy 15 sites more sites funded by the US Greenhouse Gas across the larger DC/Baltimore, MD area. Stations were deployed from 11/2024 - 04/2025 at the following locations:
+Prior to the program ending, 4 stations were deployed across the Washington, DC area, with plans to deploy 15 sites more sites funded by the US Greenhouse Gas across the larger DC/Baltimore, MD area. Stations were deployed from 11/2024 - 04/2025 at the following locations:
 
 | Location | Deployment Date | Status (as of 09/2025) | Site Photo |
 | -------- | --------------- | ---------------------- | ---------- |
