@@ -1,4 +1,4 @@
-This low-cost air quality monitor is designed as a scalable, 2-part system that can be easily modified or upgraded as sensors or sensing needs evolve. This design is comprised of the **station box** which contains all sensors and necessary electronics, and the **calibration box**, which stores the reference gases needed for real-time calibrations. *If calibrations are not needed for the CO2 sensors, the system may be operated with only the station box*. For a detailed components list, please see the [System Supplies](https://github.com/usnistgov/lcs_nec_fieldStation/wiki/System-Supplies) section.
+This low-cost air quality monitor is designed as a scalable, 2-part system that can be easily modified or upgraded as sensors or sensing needs evolve. This design is comprised of the **station box** which contains all sensors and necessary electronics, and the **calibration box**, which stores reference gases needed for real-time calibrations. *If calibrations are not needed for the CO2 sensors, the system may be operated with only the station box*. For a detailed components list, please see the [System Supplies](https://github.com/usnistgov/lcs_nec_fieldStation/wiki/System-Supplies) section.
 
 ## Station Box
 
@@ -88,4 +88,4 @@ Calibration box access panel
 | 4 | Custom 3D printed access panel shroud |
 | 5 | Aux 2 cord grip (currently not used) |
 
-Note: At this point only the bulkheads are used on this panel. USB and panel connectors were intended to be used to monitor tank pressure and calibration box temperature.
+Note: At this point only the bulkheads are used on this panel. USB and panel connectors were intended for tank pressure and calibration box temperature monitoring.
